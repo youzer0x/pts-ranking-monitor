@@ -1,0 +1,617 @@
+{
+  "session_date": "2026-11-30",
+  "next_date": "2026-12-01",
+  "session_window": "2026-11-30 17:00 → 2026-12-01 06:00 JST",
+  "generated_at": "2026-12-01 06:07 JST",
+  "criteria": {
+    "min_pct": 3.0,
+    "min_turnover_yen": 10000000,
+    "min_mcap_oku": 100,
+    "max_rows": 20,
+    "mcap_method": "jquants_valuation"
+  },
+  "counts": {
+    "qualifying": 5,
+    "published": 5,
+    "capped": 0,
+    "dropped_turnover": 21,
+    "dropped_mcap": 5
+  },
+  "rows": [
+    {
+      "code": "2160",
+      "name": "ジーエヌアイグループ",
+      "market": "グロース",
+      "mcap_oku": 1425,
+      "mcap_source": "jquants",
+      "pct": 5.59,
+      "pts": 2284.0,
+      "close": 2163.0,
+      "volume": 49200,
+      "turnover_yen": 112372800,
+      "turnover_m": 112.4,
+      "disclosures": [],
+      "factor": "当日固有の材料は確認できず。背景として、ジーエヌアイグループが11月6日に[開示](https://www.release.tdnet.info/inbs/140120261106566721.pdf)したとおり、米子会社Gyre Therapeuticsが開発するB型慢性肝炎由来の肝線維症治療薬F351は中国NMPAの実地査察を終え、承認判断が2026年末までまたは2027年第1四半期に示される可能性がある。",
+      "factor_kind": "テーマ",
+      "rank": 1,
+      "kabutan_news": [
+        {
+          "datetime": "2026-11-20T19:00:00+09:00",
+          "category": "開示",
+          "title": "ジーエヌアイグループ、設立25周年 創薬から事業化へ、世界をつなぐ次の成長ステージへ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261120/140120261120584476/"
+        },
+        {
+          "datetime": "2026-11-20T19:00:00+09:00",
+          "category": "開示",
+          "title": "GNI Group Celebrates 25th Anniversary: From Drug Discovery to Commercialization,  Connecting the World for the Next Stage of Growth",
+          "url": "https://kabutan.jp/disclosures/pdf/20261120/140120261120584480/"
+        },
+        {
+          "datetime": "2026-11-19T16:00:00+09:00",
+          "category": "開示",
+          "title": "Q&A with Institutional Investors at the Jefferies Global Healthcare Conference",
+          "url": "https://kabutan.jp/disclosures/pdf/20261119/140120261119583573/"
+        },
+        {
+          "datetime": "2026-11-19T16:00:00+09:00",
+          "category": "開示",
+          "title": "Jefferies Global Healthcare Conferenceにおける機関投資家からのご質問および回答について",
+          "url": "https://kabutan.jp/disclosures/pdf/20261119/140120261119583543/"
+        },
+        {
+          "datetime": "2026-11-13T16:30:00+09:00",
+          "category": "開示",
+          "title": "Q3 FY2026 Financial Results Corporate Presentation",
+          "url": "https://kabutan.jp/disclosures/pdf/20261113/140120261113579739/"
+        },
+        {
+          "datetime": "2026-11-13T16:30:00+09:00",
+          "category": "開示",
+          "title": "2026年12月期 第3四半期決算説明資料",
+          "url": "https://kabutan.jp/disclosures/pdf/20261113/140120261113579738/"
+        },
+        {
+          "datetime": "2026-11-13T16:30:00+09:00",
+          "category": "開示",
+          "title": "Consolidated Financial Results for Q3 FY2026 (IFRS)",
+          "url": "https://kabutan.jp/disclosures/pdf/20261113/140120261113579584/"
+        },
+        {
+          "datetime": "2026-11-13T16:30:00+09:00",
+          "category": "開示",
+          "title": "2026年12月期 第3四半期 決算短信〔IFRS〕（連結）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261113/140120261113579503/"
+        },
+        {
+          "datetime": "2026-11-13T16:30:00+09:00",
+          "category": "決算",
+          "title": "ジーエヌアイ、1-9月期(3Q累計)最終が赤字拡大で着地・7-9月期は赤字転落",
+          "url": "https://kabutan.jp/stock/news?code=2160&b=k202611130805"
+        },
+        {
+          "datetime": "2026-11-12T20:05:57+09:00",
+          "category": "注目",
+          "title": "★本日の【イチオシ決算】 ニッパツ、メルカリ、日本マイクロ (11月12日)",
+          "url": "https://kabutan.jp/stock/news?code=2160&b=n202611121270"
+        },
+        {
+          "datetime": "2026-11-06T09:00:00+09:00",
+          "category": "開示",
+          "title": "Notice Regarding Third Quarter 2026 Financial Results and Update on the F351 NDA Review by Our Subsidiary Gyre Therapeutics",
+          "url": "https://kabutan.jp/disclosures/pdf/20261106/140120261106566730/"
+        },
+        {
+          "datetime": "2026-11-06T08:50:00+09:00",
+          "category": "開示",
+          "title": "当社子会社Gyre Therapeuticsによる2026年度第３四半期決算およびF351の新薬承認審査の進捗について",
+          "url": "https://kabutan.jp/disclosures/pdf/20261106/140120261106566721/"
+        }
+      ]
+    },
+    {
+      "code": "7806",
+      "name": "ＭＴＧ",
+      "market": "グロース",
+      "mcap_oku": 2633,
+      "mcap_source": "jquants",
+      "pct": 4.48,
+      "pts": 6979.0,
+      "close": 6680.0,
+      "volume": 1900,
+      "turnover_yen": 13260100,
+      "turnover_m": 13.3,
+      "disclosures": [],
+      "factor": "東海東京が11月30日付で投資判断を「中立」から「強気」へ、目標株価を9100円から9730円へ引き上げたと、17時配信の[株探レーティング日報](https://kabutan.jp/news/marketnews/?b=n202611300975)が伝えた。同日は510円安の6680円と大幅反落（[株探](https://kabutan.jp/news/marketnews/?b=n202611300831)）しており、格上げを好感した買いが戻りの一因とみられる。",
+      "factor_kind": "報道",
+      "rank": 2,
+      "kabutan_news": [
+        {
+          "datetime": "2026-11-30T17:00:03+09:00",
+          "category": "特集",
+          "title": "レーティング日報【格上げ↑】　(11月30日)",
+          "url": "https://kabutan.jp/stock/news?code=7806&b=n202611300975"
+        },
+        {
+          "datetime": "2026-11-30T15:45:51+09:00",
+          "category": "材料",
+          "title": "新興市場銘柄ダイジェスト:コパがストップ高、MTGが大幅反落",
+          "url": "https://kabutan.jp/stock/news?code=7806&b=n202611300831"
+        },
+        {
+          "datetime": "2026-11-30T13:55:57+09:00",
+          "category": "材料",
+          "title": "MTG---大幅反落、最大20億円の自己株式取得を発表も",
+          "url": "https://kabutan.jp/stock/news?code=7806&b=n202611300671"
+        },
+        {
+          "datetime": "2026-11-27T18:15:00+09:00",
+          "category": "開示",
+          "title": "Notice Concerning Determination of Matters Related to Acquisition of Treasury Shares",
+          "url": "https://kabutan.jp/disclosures/pdf/20261127/140120261127588079/"
+        },
+        {
+          "datetime": "2026-11-27T18:00:00+09:00",
+          "category": "開示",
+          "title": "自己株式取得に係る事項の決定に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261127/140120261127587702/"
+        },
+        {
+          "datetime": "2026-11-26T11:27:00+09:00",
+          "category": "材料",
+          "title": "かっこが４日ぶり反発、「Ｏ－ＰＬＵＸ」がＭＴＧに採用",
+          "url": "https://kabutan.jp/stock/news?code=7806&b=n202611260497"
+        },
+        {
+          "datetime": "2026-11-20T09:25:02+09:00",
+          "category": "５％",
+          "title": "ＭＴＧについて、松下剛氏は保有割合が減少したと報告 [変更報告書No.20]",
+          "url": "https://kabutan.jp/stock/news?code=7806&b=n202611200369"
+        },
+        {
+          "datetime": "2026-11-19T15:30:00+09:00",
+          "category": "開示",
+          "title": "Notice Concerning Changes in Directors",
+          "url": "https://kabutan.jp/disclosures/pdf/20261119/140120261119583579/"
+        },
+        {
+          "datetime": "2026-11-19T15:30:00+09:00",
+          "category": "開示",
+          "title": "役員人事に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261119/140120261119583358/"
+        },
+        {
+          "datetime": "2026-11-13T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2タイガースポリマー、アイビー、北陸電気工業など",
+          "url": "https://kabutan.jp/stock/news?code=7806&b=n202611130334"
+        },
+        {
+          "datetime": "2026-11-12T15:51:27+09:00",
+          "category": "材料",
+          "title": "新興市場銘柄ダイジェスト:MTGが大幅続落、エクサウィザーズが急落",
+          "url": "https://kabutan.jp/stock/news?code=7806&b=n202611120988"
+        },
+        {
+          "datetime": "2026-11-12T09:48:58+09:00",
+          "category": "材料",
+          "title": "MTG---続落、26年9月期は主力ブランド好調で大幅増収増益",
+          "url": "https://kabutan.jp/stock/news?code=7806&b=n202611120356"
+        }
+      ]
+    },
+    {
+      "code": "8918",
+      "name": "ランド",
+      "market": "スタンダード",
+      "mcap_oku": 123,
+      "mcap_source": "jquants",
+      "pct": 3.75,
+      "pts": 8.3,
+      "close": 8.0,
+      "volume": 3093600,
+      "turnover_yen": 25676880,
+      "turnover_m": 25.7,
+      "disclosures": [],
+      "factor": "当日固有の材料は確認できず。PTSの8.3円は終値8円から0.3円高で、11月24日以降の7〜9円のレンジ内にあり、1円の値動きが11〜14%に相当する低位株である。",
+      "factor_kind": "テーマ",
+      "rank": 3,
+      "kabutan_news": [
+        {
+          "datetime": "2026-11-06T15:40:03+09:00",
+          "category": "５％",
+          "title": "ランドについて、Long Corridor Asset Management Limitedは保有割合が5％未満に減少したと報告 [変更報告書No.9]",
+          "url": "https://kabutan.jp/stock/news?code=8918&b=n202611061478"
+        },
+        {
+          "datetime": "2026-10-08T16:00:00+09:00",
+          "category": "決算",
+          "title": "ランド、上期経常が黒字浮上で着地・6-8月期は147倍増益",
+          "url": "https://kabutan.jp/stock/news?code=8918&b=k202610080041"
+        },
+        {
+          "datetime": "2026-10-08T16:00:00+09:00",
+          "category": "開示",
+          "title": "2027年２月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261008/140120261008547947/"
+        }
+      ]
+    },
+    {
+      "code": "3777",
+      "name": "環境フレンドリーホールディングス",
+      "market": "グロース",
+      "mcap_oku": 130,
+      "mcap_source": "jquants",
+      "pct": 3.53,
+      "pts": 35.2,
+      "close": 34.0,
+      "volume": 377800,
+      "turnover_yen": 13298560,
+      "turnover_m": 13.3,
+      "disclosures": [
+        {
+          "time": "17:00",
+          "code": "3777",
+          "name": "Ｇ－環境フレンドリー",
+          "title": "苫小牧AIデータセンター事業に係る資金の借入れに関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261130589010.pdf"
+        }
+      ],
+      "factor": "17:00に苫小牧AIデータセンター事業に係る資金の借入れを開示。AIデータセンター事業の資金手当てが具体化したことが材料視された。",
+      "factor_kind": "開示",
+      "rank": 4,
+      "kabutan_news": [
+        {
+          "datetime": "2026-11-30T17:00:00+09:00",
+          "category": "開示",
+          "title": "苫小牧AIデータセンター事業に係る資金の借入れに関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261130/140120261130589010/"
+        },
+        {
+          "datetime": "2026-11-13T14:30:00+09:00",
+          "category": "決算",
+          "title": "環境フレンド、1-9月期(3Q累計)経常が黒字浮上で着地・7-9月期も黒字浮上",
+          "url": "https://kabutan.jp/stock/news?code=3777&b=k202611130152"
+        },
+        {
+          "datetime": "2026-11-13T14:30:00+09:00",
+          "category": "開示",
+          "title": "2026年12月期 第3四半期決算短信〔日本基準〕（連結）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261113/140120261112576029/"
+        },
+        {
+          "datetime": "2026-11-11T13:56:00+09:00",
+          "category": "材料",
+          "title": "環境フレンド買われる、子会社が高性能ＧＰＵサーバーを受注",
+          "url": "https://kabutan.jp/stock/news?code=3777&b=n202611110833"
+        },
+        {
+          "datetime": "2026-11-11T13:30:00+09:00",
+          "category": "開示",
+          "title": "当社連結子会社によるNVIDIA B300搭載GPUサーバーの受注に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261111/140120261111573430/"
+        },
+        {
+          "datetime": "2026-11-02T14:54:02+09:00",
+          "category": "５％",
+          "title": "環境フレンドについて、RIHUAXING INVESTMENT LIMITEDは保有割合が5％未満に減少したと報告 [変更報告書No.2]",
+          "url": "https://kabutan.jp/stock/news?code=3777&b=n202611020753"
+        },
+        {
+          "datetime": "2026-10-26T16:30:00+09:00",
+          "category": "開示",
+          "title": "第22回新株予約権の一部行使ならびに資本金の増加に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261026/140120261026556181/"
+        },
+        {
+          "datetime": "2026-10-22T16:38:02+09:00",
+          "category": "５％",
+          "title": "環境フレンドについて、Ｓクリプトエは保有割合が減少したと報告 [変更報告書No.3]",
+          "url": "https://kabutan.jp/stock/news?code=3777&b=n202610221123"
+        },
+        {
+          "datetime": "2026-10-15T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2東武住販、クラスターT、セイファートなど",
+          "url": "https://kabutan.jp/stock/news?code=3777&b=n202610150128"
+        },
+        {
+          "datetime": "2026-10-14T15:45:25+09:00",
+          "category": "材料",
+          "title": "新興市場銘柄ダイジェスト:ココナラがストップ高、スキー場開発が続伸",
+          "url": "https://kabutan.jp/stock/news?code=3777&b=n202610140859"
+        },
+        {
+          "datetime": "2026-10-14T09:51:03+09:00",
+          "category": "材料",
+          "title": "環境フレンド---反発、韓国企業と燃料電池発電システムの導入検討で覚書、AIデータセンター対象",
+          "url": "https://kabutan.jp/stock/news?code=3777&b=n202610140308"
+        },
+        {
+          "datetime": "2026-10-13T15:30:00+09:00",
+          "category": "開示",
+          "title": "韓国KOSDAQ上場のS-Energy及びS-Prismとの戦略的協業に関する覚書締結のお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261013/140120261013549761/"
+        }
+      ]
+    },
+    {
+      "code": "3905",
+      "name": "データセクション",
+      "market": "グロース",
+      "mcap_oku": 344,
+      "mcap_source": "jquants",
+      "pct": 3.41,
+      "pts": 789.0,
+      "close": 763.0,
+      "volume": 20300,
+      "turnover_yen": 16016700,
+      "turnover_m": 16.0,
+      "disclosures": [],
+      "factor": "当日固有の材料は確認できず。背景として、データセクションが11月24日に[開示](https://www.release.tdnet.info/inbs/140120261124584625.pdf)したとおり、オアシス・マネジメントは11月18日付で保有割合を約16%へ高めて筆頭株主となり、今後12カ月以内に代表取締役の選定と資本政策に関する提案を行う予定である。",
+      "factor_kind": "テーマ",
+      "rank": 5,
+      "kabutan_news": [
+        {
+          "datetime": "2026-11-28T08:50:00+09:00",
+          "category": "注目",
+          "title": "今週の【話題株ダイジェスト】 フェニクスＢ、ＢＣＣ、インフォメテ (11月24日～27日)",
+          "url": "https://kabutan.jp/stock/news?code=3905&b=n202611280116"
+        },
+        {
+          "datetime": "2026-11-26T15:30:00+09:00",
+          "category": "開示",
+          "title": "2027年3月期第2四半期決算説明会資料",
+          "url": "https://kabutan.jp/disclosures/pdf/20261126/140120261126586886/"
+        },
+        {
+          "datetime": "2026-11-26T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2アドバンテスト、フジクラ、東京エレクトロンなど",
+          "url": "https://kabutan.jp/stock/news?code=3905&b=n202611260117"
+        },
+        {
+          "datetime": "2026-11-25T14:13:00+09:00",
+          "category": "材料",
+          "title": "＜みんかぶ・個人投資家の予想から＞＝「買い予想数上昇」３位にデータセク",
+          "url": "https://kabutan.jp/stock/news?code=3905&b=n202611250763"
+        },
+        {
+          "datetime": "2026-11-25T12:00:00+09:00",
+          "category": "開示",
+          "title": "その他の関係会社の異動に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261125/140120261125585551/"
+        },
+        {
+          "datetime": "2026-11-25T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1イビデン、野村マイクロ・サイエンス、村田製作所など",
+          "url": "https://kabutan.jp/stock/news?code=3905&b=n202611250128"
+        },
+        {
+          "datetime": "2026-11-24T15:42:09+09:00",
+          "category": "材料",
+          "title": "新興市場銘柄ダイジェスト:CRAVIAが急騰、データセクがストップ高",
+          "url": "https://kabutan.jp/stock/news?code=3905&b=n202611240957"
+        },
+        {
+          "datetime": "2026-11-24T15:40:05+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 12 銘柄　　S安＝ 1 銘柄　(11月24日)",
+          "url": "https://kabutan.jp/stock/news?code=3905&b=n202611240945"
+        },
+        {
+          "datetime": "2026-11-24T14:34:00+09:00",
+          "category": "材料",
+          "title": "＜みんかぶ・個人投資家の予想から＞＝「買い予想数上昇」２位にデータセク",
+          "url": "https://kabutan.jp/stock/news?code=3905&b=n202611240857"
+        },
+        {
+          "datetime": "2026-11-24T14:13:08+09:00",
+          "category": "材料",
+          "title": "データセク---ストップ高買い気配、オアシス・マネジメントの保有比率上昇と重要提案を材料視",
+          "url": "https://kabutan.jp/stock/news?code=3905&b=n202611240772"
+        },
+        {
+          "datetime": "2026-11-24T11:05:00+09:00",
+          "category": "開示",
+          "title": "主要株主及び主要株主である筆頭株主の異動に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261124/140120261124584625/"
+        },
+        {
+          "datetime": "2026-11-24T09:43:00+09:00",
+          "category": "材料",
+          "title": "データセクはＳ高カイ気配、オアシスによる買い増し判明で思惑",
+          "url": "https://kabutan.jp/stock/news?code=3905&b=n202611240383"
+        }
+      ]
+    }
+  ],
+  "dropped_turnover": [
+    {
+      "code": "7689",
+      "name": "コパ・コーポレーション",
+      "pct": 20.46,
+      "turnover_m": 4.3,
+      "volume": 9100
+    },
+    {
+      "code": "9213",
+      "name": "セイファート",
+      "pct": 19.18,
+      "turnover_m": 2.1,
+      "volume": 2300
+    },
+    {
+      "code": "9934",
+      "name": "因幡電機産業",
+      "pct": 15.39,
+      "turnover_m": 3.6,
+      "volume": 1200
+    },
+    {
+      "code": "4395",
+      "name": "アクリート",
+      "pct": 12.3,
+      "turnover_m": 2.9,
+      "volume": 4600
+    },
+    {
+      "code": "3553",
+      "name": "共和レザー",
+      "pct": 10.96,
+      "turnover_m": 0.3,
+      "volume": 300
+    },
+    {
+      "code": "3967",
+      "name": "エルテス",
+      "pct": 9.72,
+      "turnover_m": 5.0,
+      "volume": 7200
+    },
+    {
+      "code": "3133",
+      "name": "海帆",
+      "pct": 8.0,
+      "turnover_m": 0.3,
+      "volume": 11900
+    },
+    {
+      "code": "3835",
+      "name": "ｅＢＡＳＥ",
+      "pct": 7.81,
+      "turnover_m": 1.6,
+      "volume": 4500
+    },
+    {
+      "code": "7063",
+      "name": "Ｂｉｒｄｍａｎ",
+      "pct": 7.71,
+      "turnover_m": 5.9,
+      "volume": 157000
+    },
+    {
+      "code": "3189",
+      "name": "ＡＮＡＰホールディングス",
+      "pct": 6.73,
+      "turnover_m": 0.8,
+      "volume": 16100
+    },
+    {
+      "code": "146A",
+      "name": "コロンビア・ワークス",
+      "pct": 5.67,
+      "turnover_m": 1.5,
+      "volume": 500
+    },
+    {
+      "code": "6835",
+      "name": "アライドテレシスホールディングス",
+      "pct": 5.42,
+      "turnover_m": 2.8,
+      "volume": 11000
+    },
+    {
+      "code": "6696",
+      "name": "トラース・オン・プロダクト",
+      "pct": 5.22,
+      "turnover_m": 0.0,
+      "volume": 100
+    },
+    {
+      "code": "653A",
+      "name": "ＭａｂＧｅｎｅｓｉｓ",
+      "pct": 4.85,
+      "turnover_m": 1.3,
+      "volume": 2400
+    },
+    {
+      "code": "4599",
+      "name": "ステムリム",
+      "pct": 4.07,
+      "turnover_m": 0.1,
+      "volume": 800
+    },
+    {
+      "code": "6573",
+      "name": "ＣＲＡＶＩＡ",
+      "pct": 3.91,
+      "turnover_m": 3.0,
+      "volume": 124300
+    },
+    {
+      "code": "3687",
+      "name": "フィックスターズ",
+      "pct": 3.83,
+      "turnover_m": 4.2,
+      "volume": 2600
+    },
+    {
+      "code": "8887",
+      "name": "シーラホールディングス",
+      "pct": 3.78,
+      "turnover_m": 2.2,
+      "volume": 7300
+    },
+    {
+      "code": "338A",
+      "name": "ＺｅｎｍｕＴｅｃｈ",
+      "pct": 3.32,
+      "turnover_m": 8.9,
+      "volume": 2500
+    },
+    {
+      "code": "4438",
+      "name": "Ｗｅｌｂｙ",
+      "pct": 3.16,
+      "turnover_m": 0.0,
+      "volume": 100
+    },
+    {
+      "code": "7990",
+      "name": "グローブライド",
+      "pct": 3.06,
+      "turnover_m": 0.9,
+      "volume": 300
+    }
+  ],
+  "dropped_mcap": [
+    {
+      "code": "3858",
+      "name": "ユビキタスＡＩ",
+      "pct": 15.73,
+      "turnover_m": 18.2,
+      "mcap_oku": 35
+    },
+    {
+      "code": "265A",
+      "name": "Ｈｍｃｏｍｍ",
+      "pct": 9.58,
+      "turnover_m": 22.4,
+      "mcap_oku": 25
+    },
+    {
+      "code": "281A",
+      "name": "インフォメティス",
+      "pct": 5.05,
+      "turnover_m": 82.0,
+      "mcap_oku": 25
+    },
+    {
+      "code": "4422",
+      "name": "ＶＡＬＵＥＮＥＸ",
+      "pct": 4.33,
+      "turnover_m": 72.5,
+      "mcap_oku": 67
+    },
+    {
+      "code": "4586",
+      "name": "メドレックス",
+      "pct": 3.23,
+      "turnover_m": 61.2,
+      "mcap_oku": 66
+    }
+  ]
+}
