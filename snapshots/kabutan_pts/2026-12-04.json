@@ -1,0 +1,277 @@
+{
+ "session_date": "2026-12-04",
+ "fetched_at": "2026-12-05 06:06 JST",
+ "min_pct": 3.0,
+ "rows": [
+  {
+   "code": "1496",
+   "name": "ｉＳＩＧ債Ｈ",
+   "badge": "東Ｅ",
+   "close_k": 1572.0,
+   "pts": 1972.0,
+   "pct": 25.45,
+   "volume": 130,
+   "turnover_yen": 256360.0
+  },
+  {
+   "code": "8898",
+   "name": "センチュ２１",
+   "badge": "東Ｓ",
+   "close_k": 1106.0,
+   "pts": 1350.0,
+   "pct": 22.06,
+   "volume": 100,
+   "turnover_yen": 135000.0
+  },
+  {
+   "code": "285A",
+   "name": "キオクシア",
+   "badge": "東Ｐ",
+   "close_k": 9743.0,
+   "pts": 11013.0,
+   "pct": 13.04,
+   "volume": 1249500,
+   "turnover_yen": 13760743500.0
+  },
+  {
+   "code": "194A",
+   "name": "ウルフハンド",
+   "badge": "東Ｇ",
+   "close_k": 1239.0,
+   "pts": 1398.0,
+   "pct": 12.83,
+   "volume": 100,
+   "turnover_yen": 139800.0
+  },
+  {
+   "code": "2769",
+   "name": "ヴィレッジＶ",
+   "badge": "東Ｓ",
+   "close_k": 833.0,
+   "pts": 909.6,
+   "pct": 9.2,
+   "volume": 200,
+   "turnover_yen": 181920.0
+  },
+  {
+   "code": "7603",
+   "name": "ジーイエット",
+   "badge": "東Ｓ",
+   "close_k": 22.0,
+   "pts": 23.7,
+   "pct": 7.73,
+   "volume": 340000,
+   "turnover_yen": 8058000.0
+  },
+  {
+   "code": "4260",
+   "name": "ハイブリッド",
+   "badge": "東Ｇ",
+   "close_k": 213.0,
+   "pts": 227.0,
+   "pct": 6.57,
+   "volume": 383400,
+   "turnover_yen": 87031800.0
+  },
+  {
+   "code": "3858",
+   "name": "ユビＡＩ",
+   "badge": "東Ｓ",
+   "close_k": 519.0,
+   "pts": 548.0,
+   "pct": 5.59,
+   "volume": 661700,
+   "turnover_yen": 362611600.0
+  },
+  {
+   "code": "2370",
+   "name": "メディネット",
+   "badge": "東Ｇ",
+   "close_k": 15.0,
+   "pts": 15.8,
+   "pct": 5.33,
+   "volume": 133900,
+   "turnover_yen": 2115620.0
+  },
+  {
+   "code": "4371",
+   "name": "ＣＣＴ",
+   "badge": "東Ｇ",
+   "close_k": 1510.0,
+   "pts": 1590.0,
+   "pct": 5.3,
+   "volume": 3600,
+   "turnover_yen": 5724000.0
+  },
+  {
+   "code": "576A",
+   "name": "ＧＸＣカバコ",
+   "badge": "東Ｅ",
+   "close_k": 691.0,
+   "pts": 726.0,
+   "pct": 5.07,
+   "volume": 10,
+   "turnover_yen": 7260.0
+  },
+  {
+   "code": "606A",
+   "name": "金２倍ブル",
+   "badge": "東Ｅ",
+   "close_k": 14820.0,
+   "pts": 15550.0,
+   "pct": 4.93,
+   "volume": 118,
+   "turnover_yen": 1834900.0
+  },
+  {
+   "code": "9204",
+   "name": "スカイマーク",
+   "badge": "東Ｇ",
+   "close_k": 563.0,
+   "pts": 590.0,
+   "pct": 4.8,
+   "volume": 1400,
+   "turnover_yen": 826000.0
+  },
+  {
+   "code": "4418",
+   "name": "ＪＤＳＣ",
+   "badge": "東Ｇ",
+   "close_k": 1118.0,
+   "pts": 1171.0,
+   "pct": 4.74,
+   "volume": 100,
+   "turnover_yen": 117100.0
+  },
+  {
+   "code": "4196",
+   "name": "ネオマーケ",
+   "badge": "東Ｓ",
+   "close_k": 1339.0,
+   "pts": 1400.0,
+   "pct": 4.56,
+   "volume": 100,
+   "turnover_yen": 140000.0
+  },
+  {
+   "code": "4881",
+   "name": "ファンペップ",
+   "badge": "東Ｇ",
+   "close_k": 45.0,
+   "pts": 46.9,
+   "pct": 4.22,
+   "volume": 1000,
+   "turnover_yen": 46900.0
+  },
+  {
+   "code": "1542",
+   "name": "純銀信託",
+   "badge": "東Ｅ",
+   "close_k": 20055.0,
+   "pts": 20900.0,
+   "pct": 4.21,
+   "volume": 510,
+   "turnover_yen": 10659000.0
+  },
+  {
+   "code": "6996",
+   "name": "ニチコン",
+   "badge": "東Ｐ",
+   "close_k": 2055.0,
+   "pts": 2139.0,
+   "pct": 4.09,
+   "volume": 100,
+   "turnover_yen": 213900.0
+  },
+  {
+   "code": "8746",
+   "name": "ｕｎｂａｎｋ",
+   "badge": "東Ｓ",
+   "close_k": 75.0,
+   "pts": 77.9,
+   "pct": 3.87,
+   "volume": 1200,
+   "turnover_yen": 93480.0
+  },
+  {
+   "code": "6072",
+   "name": "ＥＲＴＨ",
+   "badge": "東Ｓ",
+   "close_k": 743.0,
+   "pts": 770.0,
+   "pct": 3.63,
+   "volume": 400,
+   "turnover_yen": 308000.0
+  },
+  {
+   "code": "1873",
+   "name": "日本ハウス",
+   "badge": "東Ｐ",
+   "close_k": 328.0,
+   "pts": 339.9,
+   "pct": 3.63,
+   "volume": 4300,
+   "turnover_yen": 1461570.0
+  },
+  {
+   "code": "2250",
+   "name": "ｉＳ日株気候",
+   "badge": "東Ｅ",
+   "close_k": 367.0,
+   "pts": 380.0,
+   "pct": 3.54,
+   "volume": 20,
+   "turnover_yen": 7600.0
+  },
+  {
+   "code": "4331",
+   "name": "Ｔ＆Ｇニーズ",
+   "badge": "東Ｐ",
+   "close_k": 808.0,
+   "pts": 836.2,
+   "pct": 3.49,
+   "volume": 3000,
+   "turnover_yen": 2508600.0
+  },
+  {
+   "code": "7353",
+   "name": "Ｋラーニング",
+   "badge": "東Ｇ",
+   "close_k": 447.0,
+   "pts": 462.6,
+   "pct": 3.49,
+   "volume": 1000,
+   "turnover_yen": 462600.0
+  },
+  {
+   "code": "4763",
+   "name": "Ｃ＆Ｒ",
+   "badge": "東Ｐ",
+   "close_k": 1469.0,
+   "pts": 1520.0,
+   "pct": 3.47,
+   "volume": 2600,
+   "turnover_yen": 3952000.0
+  },
+  {
+   "code": "4443",
+   "name": "Ｓａｎｓａｎ",
+   "badge": "東Ｐ",
+   "close_k": 1852.0,
+   "pts": 1915.0,
+   "pct": 3.4,
+   "volume": 5700,
+   "turnover_yen": 10915500.0
+  },
+  {
+   "code": "3436",
+   "name": "ＳＵＭＣＯ",
+   "badge": "東Ｐ",
+   "close_k": 2246.0,
+   "pts": 2320.0,
+   "pct": 3.29,
+   "volume": 11500,
+   "turnover_yen": 26680000.0
+  }
+ ]
+}
