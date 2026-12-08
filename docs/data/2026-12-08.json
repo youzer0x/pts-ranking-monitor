@@ -1,0 +1,531 @@
+{
+  "session_date": "2026-12-08",
+  "next_date": "2026-12-09",
+  "session_window": "2026-12-08 17:00 → 2026-12-09 06:00 JST",
+  "generated_at": "2026-12-09 06:06 JST",
+  "criteria": {
+    "min_pct": 3.0,
+    "min_turnover_yen": 10000000,
+    "min_mcap_oku": 100,
+    "max_rows": 20,
+    "mcap_method": "jquants_valuation"
+  },
+  "counts": {
+    "qualifying": 4,
+    "published": 4,
+    "capped": 0,
+    "dropped_turnover": 16,
+    "dropped_mcap": 7
+  },
+  "rows": [
+    {
+      "code": "441A",
+      "name": "ＮＥ",
+      "market": "グロース",
+      "mcap_oku": 104,
+      "mcap_source": "jquants",
+      "pct": 25.4,
+      "pts": 395.0,
+      "close": 315.0,
+      "volume": 49300,
+      "turnover_yen": 19473500,
+      "turnover_m": 19.5,
+      "disclosures": [],
+      "factor": "12月8日12:00配信のリリースで三菱UFJ銀行など5社がAIエージェントによる購買「Agentic Commerce」の協業開始を発表し、NEは一般消費者向け実証（2027年3月中の開始目標）の相手となった（[PR TIMES](https://prtimes.jp/main/html/rd/p/000000076.000125456.html)）。これを材料視して日中は315円のストップ高で引け（[株探](https://s.kabutan.jp/news/n202612090055/)）、夜間取引でも買いが続いたとみられ、17:30時点で395円（東証終値比+25.4%）と値上がり率1位だった（[株探](https://s.kabutan.jp/news/n202612081116/)）。",
+      "factor_kind": "テーマ",
+      "rank": 1,
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-08T15:40:03+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 5 銘柄　　S安＝ 0 銘柄　(12月8日)",
+          "url": "https://kabutan.jp/stock/news?code=441A&b=n202612080895"
+        },
+        {
+          "datetime": "2026-12-08T13:49:00+09:00",
+          "category": "材料",
+          "title": "ＮＥがＳ高カイ気配に張り付く、三菱ＵＦＪ銀との協業開始を材料視",
+          "url": "https://kabutan.jp/stock/news?code=441A&b=n202612080723"
+        },
+        {
+          "datetime": "2026-12-08T11:30:00+09:00",
+          "category": "開示",
+          "title": "Agentic Commerceの社会実装に向けた協業開始に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261208/140120261204592100/"
+        },
+        {
+          "datetime": "2026-12-02T11:30:00+09:00",
+          "category": "開示",
+          "title": "NE、ChatGPTやClaudeからネクストエンジンを使える「NE STUDIO MCP」を提供開始",
+          "url": "https://kabutan.jp/disclosures/pdf/20261202/140120261201590276/"
+        },
+        {
+          "datetime": "2026-10-15T19:30:00+09:00",
+          "category": "特集",
+          "title": "ECビジネス最前線、躍動前夜の「エージェンティックコマース」関連株 ＜株探トップ特集＞",
+          "url": "https://kabutan.jp/stock/news?code=441A&b=n202610151154"
+        },
+        {
+          "datetime": "2026-09-30T15:30:00+09:00",
+          "category": "開示",
+          "title": "（開示事項の経過）当社子会社による事業の譲り受けに関する契約書締結のお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20260930/140120260930543025/"
+        },
+        {
+          "datetime": "2026-09-18T15:30:00+09:00",
+          "category": "開示",
+          "title": "[Delayed]Q1 FY4/2027 Results Briefing Materials",
+          "url": "https://kabutan.jp/disclosures/pdf/20260918/140120260918538413/"
+        },
+        {
+          "datetime": "2026-09-18T15:30:00+09:00",
+          "category": "開示",
+          "title": "リストリクテッド・ストック報酬制度に基づく新株式の発行の払込完了に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20260918/140120260918538402/"
+        },
+        {
+          "datetime": "2026-09-18T15:30:00+09:00",
+          "category": "開示",
+          "title": "当社子会社による事業の譲り受けに関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20260918/140120260918538398/"
+        },
+        {
+          "datetime": "2026-09-16T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2ビーエイブル、かどや製油、中本パックスなど",
+          "url": "https://kabutan.jp/stock/news?code=441A&b=n202609160104"
+        },
+        {
+          "datetime": "2026-09-14T15:30:00+09:00",
+          "category": "決算",
+          "title": "ＮＥ、5-7月期(1Q)経常は13％減益で着地",
+          "url": "https://kabutan.jp/stock/news?code=441A&b=k202609140049"
+        },
+        {
+          "datetime": "2026-09-14T15:30:00+09:00",
+          "category": "開示",
+          "title": "2027年４月期第１四半期決算説明資料",
+          "url": "https://kabutan.jp/disclosures/pdf/20260914/140120260914535761/"
+        }
+      ]
+    },
+    {
+      "code": "4563",
+      "name": "アンジェス",
+      "market": "グロース",
+      "mcap_oku": 125,
+      "mcap_source": "jquants",
+      "pct": 6.67,
+      "pts": 32.0,
+      "close": 30.0,
+      "volume": 324000,
+      "turnover_yen": 10368000,
+      "turnover_m": 10.4,
+      "disclosures": [],
+      "factor": "[アンジェス適時開示(12/8 16時)](https://files.anges.co.jp/anges-cms/documents/ir/9e825263-a578-4c05-8186-e16913aff33d/1796713299072_document.pdf)で、子会社EmendoBio社のライセンス先Anocca社が、KRAS変異を標的とする膵がん向けTCR-T療法の第1相試験で高用量コホートの初回投与を実施したと公表。業績への影響はないとするが、提携先の進展を材料視した買いが入り、11/25開示のFDAによるBLA分割申請の受理（12月に初回資料提出予定、[アンジェス適時開示(11/25)](https://files.anges.co.jp/anges-cms/documents/ir/e44d761a-330a-49ca-a1c0-f163dec6bd9a/1795590251993_document.pdf)）への期待も並走したとみられる。",
+      "factor_kind": "開示",
+      "rank": 2,
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-08T16:00:00+09:00",
+          "category": "開示",
+          "title": "連結子会社EmendoBio社が提携先Anocca社の臨床開発の進展と製品ラインアップ拡充を発表",
+          "url": "https://kabutan.jp/disclosures/pdf/20261208/140120261207592858/"
+        },
+        {
+          "datetime": "2026-12-01T16:00:00+09:00",
+          "category": "開示",
+          "title": "行使価額修正条項付新株予約権の月間行使状況に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261201/140120261130589085/"
+        },
+        {
+          "datetime": "2026-11-27T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1メディアドゥ、メイコー、キオクシアHDなど",
+          "url": "https://kabutan.jp/stock/news?code=4563&b=n202611270029"
+        },
+        {
+          "datetime": "2026-11-26T15:44:47+09:00",
+          "category": "材料",
+          "title": "新興市場銘柄ダイジェスト:アンジェスが急騰、フォトシンスが続伸",
+          "url": "https://kabutan.jp/stock/news?code=4563&b=n202611260882"
+        },
+        {
+          "datetime": "2026-11-26T10:10:25+09:00",
+          "category": "材料",
+          "title": "アンジェス---急騰、FDAがHGF遺伝子治療用製品の分割申請及びBLAの提出計画を受理",
+          "url": "https://kabutan.jp/stock/news?code=4563&b=n202611260390"
+        },
+        {
+          "datetime": "2026-11-25T16:00:00+09:00",
+          "category": "開示",
+          "title": "FDAによるHGF遺伝子治療用製品の分割申請及びBLAの提出計画の受理に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261125/140120261125586131/"
+        },
+        {
+          "datetime": "2026-11-16T18:09:42+09:00",
+          "category": "材料",
+          "title": "アンジェス---3Qは16.2%増収、HGF遺伝子治療用製品のBLA申請準備を推進",
+          "url": "https://kabutan.jp/stock/news?code=4563&b=n202611161206"
+        },
+        {
+          "datetime": "2026-11-13T16:00:00+09:00",
+          "category": "開示",
+          "title": "営業外収益、営業外費用、特別利益、特別損失並びに法人税等調整額の計上及び業績予想の修正に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261113/140120261112577047/"
+        },
+        {
+          "datetime": "2026-11-13T16:00:00+09:00",
+          "category": "開示",
+          "title": "2026年12月期第３四半期決算短信〔日本基準〕（連結）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261113/140120261112576989/"
+        },
+        {
+          "datetime": "2026-11-13T16:00:00+09:00",
+          "category": "決算",
+          "title": "アンジェス、今期最終を赤字縮小に上方修正",
+          "url": "https://kabutan.jp/stock/news?code=4563&b=k202611130772"
+        },
+        {
+          "datetime": "2026-11-02T16:00:00+09:00",
+          "category": "開示",
+          "title": "行使価額修正条項付新株予約権の月間行使状況に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261102/140120261030561792/"
+        },
+        {
+          "datetime": "2026-10-27T11:55:02+09:00",
+          "category": "５％",
+          "title": "アンジェスについて、グロースパートナーズは保有割合が減少したと報告 [変更報告書No.2]",
+          "url": "https://kabutan.jp/stock/news?code=4563&b=n202610270551"
+        }
+      ]
+    },
+    {
+      "code": "6387",
+      "name": "サムコ",
+      "market": "プライム",
+      "mcap_oku": 520,
+      "mcap_source": "jquants",
+      "pct": 6.65,
+      "pts": 6900.0,
+      "close": 6470.0,
+      "volume": 10100,
+      "turnover_yen": 69690000,
+      "turnover_m": 69.7,
+      "disclosures": [
+        {
+          "time": "15:30",
+          "code": "6387",
+          "name": "サムコ",
+          "title": "2027年７月期 第１四半期決算短信〔日本基準〕（非連結）",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261208592967.pdf"
+        }
+      ],
+      "factor": "12月8日15:30に2027年7月期第1四半期決算を開示し、8〜10月期の経常利益は前年同期比6.9倍の大幅増益で着地した。決算内容を好感した買いがナイトで先行した。",
+      "factor_kind": "開示",
+      "rank": 3,
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-08T19:11:30+09:00",
+          "category": "注目",
+          "title": "★本日の【イチオシ決算】 サムコ (12月8日)",
+          "url": "https://kabutan.jp/stock/news?code=6387&b=n202612081239"
+        },
+        {
+          "datetime": "2026-12-08T17:06:21+09:00",
+          "category": "注目",
+          "title": "★本日の【サプライズ決算】速報 (12月08日)",
+          "url": "https://kabutan.jp/stock/news?code=6387&b=n202612081086"
+        },
+        {
+          "datetime": "2026-12-08T15:30:00+09:00",
+          "category": "決算",
+          "title": "サムコ、8-10月期(1Q)経常は6.9倍増益で着地",
+          "url": "https://kabutan.jp/stock/news?code=6387&b=k202612080007"
+        },
+        {
+          "datetime": "2026-12-08T15:30:00+09:00",
+          "category": "開示",
+          "title": "Non-consolidated Financial Results for the Three Months Ended October 31, 2026 (Under Japanese GAAP)",
+          "url": "https://kabutan.jp/disclosures/pdf/20261208/140120261208593087/"
+        },
+        {
+          "datetime": "2026-12-08T15:30:00+09:00",
+          "category": "開示",
+          "title": "2027年７月期 第１四半期決算短信〔日本基準〕（非連結）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261208/140120261208592967/"
+        },
+        {
+          "datetime": "2026-12-07T19:18:45+09:00",
+          "category": "注目",
+          "title": "★本日の【イチオシ決算】 ソフトクリエ、日本電設、データアプリ (12月7日)",
+          "url": "https://kabutan.jp/stock/news?code=6387&b=n202612071289"
+        },
+        {
+          "datetime": "2026-12-07T17:04:17+09:00",
+          "category": "注目",
+          "title": "★本日の【サプライズ決算】速報 (12月07日)",
+          "url": "https://kabutan.jp/stock/news?code=6387&b=n202612071170"
+        },
+        {
+          "datetime": "2026-11-16T12:28:00+09:00",
+          "category": "開示",
+          "title": "コーポレート・ガバナンスに関する報告書 2026/11/16",
+          "url": "https://kabutan.jp/disclosures/pdf/20261116/140120261112575604/"
+        },
+        {
+          "datetime": "2026-11-09T15:04:02+09:00",
+          "category": "５％",
+          "title": "サムコについて、野村証は保有割合が減少したと報告 [変更報告書No.21]",
+          "url": "https://kabutan.jp/stock/news?code=6387&b=n202611090929"
+        },
+        {
+          "datetime": "2026-11-05T19:30:00+09:00",
+          "category": "特集",
+          "title": "AI電力消費抑制の救世主、舞い上がる「SiCパワー半導体」関連株 ＜株探トップ特集＞",
+          "url": "https://kabutan.jp/stock/news?code=6387&b=n202611051543"
+        },
+        {
+          "datetime": "2026-11-05T15:40:12+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 6 銘柄　　S安＝ 14 銘柄　(11月5日)",
+          "url": "https://kabutan.jp/stock/news?code=6387&b=n202611051239"
+        },
+        {
+          "datetime": "2026-10-23T15:30:00+09:00",
+          "category": "開示",
+          "title": "Notice Concerning the Company’s Approach and Policy on Reduction of the Minimum Investment Unit",
+          "url": "https://kabutan.jp/disclosures/pdf/20261023/140120261023555398/"
+        }
+      ]
+    },
+    {
+      "code": "581A",
+      "name": "ＧＯ",
+      "market": "グロース",
+      "mcap_oku": 2570,
+      "mcap_source": "jquants",
+      "pct": 3.57,
+      "pts": 3190.0,
+      "close": 3080.0,
+      "volume": 9300,
+      "turnover_yen": 29667000,
+      "turnover_m": 29.7,
+      "disclosures": [
+        {
+          "time": "18:30",
+          "code": "581A",
+          "name": "Ｇ－ＧＯ",
+          "title": "自己株式取得に係る事項の決定に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261208593249.pdf"
+        }
+      ],
+      "factor": "12月8日18:30に自己株式取得の実施を決定したと開示した。株主還元と需給改善への期待から買いが入った。",
+      "factor_kind": "開示",
+      "rank": 4,
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-08T18:30:00+09:00",
+          "category": "開示",
+          "title": "Notice regarding the Repurchase of Shares",
+          "url": "https://kabutan.jp/disclosures/pdf/20261208/140120261208593253/"
+        },
+        {
+          "datetime": "2026-12-08T18:30:00+09:00",
+          "category": "開示",
+          "title": "自己株式取得に係る事項の決定に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261208/140120261208593249/"
+        },
+        {
+          "datetime": "2026-12-04T10:31:00+09:00",
+          "category": "材料",
+          "title": "＜みんかぶ・個人投資家の予想から＞＝「買い予想数上昇」１位にＧＯ",
+          "url": "https://kabutan.jp/stock/news?code=581A&b=n202612040484"
+        },
+        {
+          "datetime": "2026-12-02T19:30:00+09:00",
+          "category": "特集",
+          "title": "「自動運転」が社会実装へフルスロットル、関連株は投資マネー誘引へ ＜株探トップ特集＞",
+          "url": "https://kabutan.jp/stock/news?code=581A&b=n202612021188"
+        },
+        {
+          "datetime": "2026-12-01T19:30:00+09:00",
+          "category": "特集",
+          "title": "師走IPOスタートへ、「WHIHD」「スマートニュース」など15社登場 ＜株探トップ特集＞",
+          "url": "https://kabutan.jp/stock/news?code=581A&b=n202612011169"
+        },
+        {
+          "datetime": "2026-11-27T09:35:02+09:00",
+          "category": "５％",
+          "title": "ＧＯについて、日本交通ホールディングスは保有割合が減少したと報告 [変更報告書No.1]",
+          "url": "https://kabutan.jp/stock/news?code=581A&b=n202611270247"
+        }
+      ]
+    }
+  ],
+  "dropped_turnover": [
+    {
+      "code": "7603",
+      "name": "ジーイエット",
+      "pct": 128.57,
+      "turnover_m": 0.4,
+      "volume": 9100
+    },
+    {
+      "code": "504A",
+      "name": "イノバセル",
+      "pct": 19.51,
+      "turnover_m": 2.6,
+      "volume": 5400
+    },
+    {
+      "code": "2983",
+      "name": "アールプランナー",
+      "pct": 10.72,
+      "turnover_m": 0.5,
+      "volume": 300
+    },
+    {
+      "code": "3772",
+      "name": "ウェルス・マネジメント",
+      "pct": 9.44,
+      "turnover_m": 0.2,
+      "volume": 200
+    },
+    {
+      "code": "6078",
+      "name": "バリューＨＲ",
+      "pct": 8.87,
+      "turnover_m": 0.3,
+      "volume": 200
+    },
+    {
+      "code": "4593",
+      "name": "ヘリオス",
+      "pct": 4.98,
+      "turnover_m": 4.6,
+      "volume": 18400
+    },
+    {
+      "code": "5284",
+      "name": "ヤマウホールディングス",
+      "pct": 4.97,
+      "turnover_m": 0.2,
+      "volume": 100
+    },
+    {
+      "code": "3672",
+      "name": "オルトプラスホールディングス",
+      "pct": 4.62,
+      "turnover_m": 0.2,
+      "volume": 15300
+    },
+    {
+      "code": "3911",
+      "name": "Ａｉｍｉｎｇ",
+      "pct": 4.45,
+      "turnover_m": 0.1,
+      "volume": 300
+    },
+    {
+      "code": "4061",
+      "name": "デンカ",
+      "pct": 4.32,
+      "turnover_m": 4.5,
+      "volume": 1500
+    },
+    {
+      "code": "4275",
+      "name": "カーリット",
+      "pct": 3.98,
+      "turnover_m": 0.2,
+      "volume": 100
+    },
+    {
+      "code": "2769",
+      "name": "ヴィレッジヴァンガードコーポレーション",
+      "pct": 3.68,
+      "turnover_m": 0.3,
+      "volume": 300
+    },
+    {
+      "code": "4052",
+      "name": "フィーチャ",
+      "pct": 3.52,
+      "turnover_m": 0.1,
+      "volume": 100
+    },
+    {
+      "code": "9704",
+      "name": "アゴーラ　ホスピタリティー　グループ",
+      "pct": 3.16,
+      "turnover_m": 0.1,
+      "volume": 4600
+    },
+    {
+      "code": "3823",
+      "name": "ＴＨＥ　ＷＨＹ　ＨＯＷ　ＤＯ　ＣＯＭＰＡＮＹ",
+      "pct": 3.02,
+      "turnover_m": 4.4,
+      "volume": 99900
+    },
+    {
+      "code": "2164",
+      "name": "地域新聞社",
+      "pct": 3.0,
+      "turnover_m": 0.0,
+      "volume": 100
+    }
+  ],
+  "dropped_mcap": [
+    {
+      "code": "2459",
+      "name": "アウンコンサルティング",
+      "pct": 38.96,
+      "turnover_m": 19.2,
+      "mcap_oku": 6
+    },
+    {
+      "code": "281A",
+      "name": "インフォメティス",
+      "pct": 8.86,
+      "turnover_m": 12.5,
+      "mcap_oku": 29
+    },
+    {
+      "code": "462A",
+      "name": "ＦＵＮＤＩＮＮＯ",
+      "pct": 7.08,
+      "turnover_m": 38.4,
+      "mcap_oku": 51
+    },
+    {
+      "code": "6522",
+      "name": "アスタリスク",
+      "pct": 5.65,
+      "turnover_m": 112.5,
+      "mcap_oku": 70
+    },
+    {
+      "code": "3858",
+      "name": "ユビキタスＡＩ",
+      "pct": 5.01,
+      "turnover_m": 318.3,
+      "mcap_oku": 75
+    },
+    {
+      "code": "4260",
+      "name": "ハイブリッドテクノロジーズ",
+      "pct": 3.74,
+      "turnover_m": 30.2,
+      "mcap_oku": 38
+    },
+    {
+      "code": "4582",
+      "name": "シンバイオ製薬",
+      "pct": 3.72,
+      "turnover_m": 16.3,
+      "mcap_oku": 87
+    }
+  ]
+}
