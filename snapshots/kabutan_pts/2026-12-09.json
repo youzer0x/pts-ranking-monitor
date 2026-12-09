@@ -1,0 +1,347 @@
+{
+ "session_date": "2026-12-09",
+ "fetched_at": "2026-12-10 06:06 JST",
+ "min_pct": 3.0,
+ "rows": [
+  {
+   "code": "7590",
+   "name": "タカショー",
+   "badge": "東Ｓ",
+   "close_k": 398.0,
+   "pts": 477.0,
+   "pct": 19.85,
+   "volume": 100,
+   "turnover_yen": 47700.0
+  },
+  {
+   "code": "2459",
+   "name": "アウン",
+   "badge": "東Ｓ",
+   "close_k": 107.0,
+   "pts": 123.9,
+   "pct": 15.79,
+   "volume": 986000,
+   "turnover_yen": 122165400.0
+  },
+  {
+   "code": "341A",
+   "name": "トヨコー",
+   "badge": "東Ｇ",
+   "close_k": 647.0,
+   "pts": 747.0,
+   "pct": 15.46,
+   "volume": 1700,
+   "turnover_yen": 1269900.0
+  },
+  {
+   "code": "3825",
+   "name": "リミックス",
+   "badge": "東Ｓ",
+   "close_k": 176.0,
+   "pts": 195.0,
+   "pct": 10.8,
+   "volume": 28500,
+   "turnover_yen": 5557500.0
+  },
+  {
+   "code": "5032",
+   "name": "エニーカラー",
+   "badge": "東Ｐ",
+   "close_k": 2900.0,
+   "pts": 3203.0,
+   "pct": 10.45,
+   "volume": 20400,
+   "turnover_yen": 65341200.0
+  },
+  {
+   "code": "504A",
+   "name": "イノバセル",
+   "badge": "東Ｇ",
+   "close_k": 490.0,
+   "pts": 538.9,
+   "pct": 9.98,
+   "volume": 71300,
+   "turnover_yen": 38423570.0
+  },
+  {
+   "code": "2388",
+   "name": "ウェッジＨＤ",
+   "badge": "東Ｇ",
+   "close_k": 13.0,
+   "pts": 14.2,
+   "pct": 9.23,
+   "volume": 857000,
+   "turnover_yen": 12169400.0
+  },
+  {
+   "code": "3350",
+   "name": "メタプラ",
+   "badge": "東Ｓ",
+   "close_k": 134.0,
+   "pts": 146.0,
+   "pct": 8.96,
+   "volume": 841500,
+   "turnover_yen": 122859000.0
+  },
+  {
+   "code": "5010",
+   "name": "日精蝋",
+   "badge": "東Ｓ",
+   "close_k": 272.0,
+   "pts": 293.0,
+   "pct": 7.72,
+   "volume": 26200,
+   "turnover_yen": 7676600.0
+  },
+  {
+   "code": "285A",
+   "name": "キオクシア",
+   "badge": "東Ｐ",
+   "close_k": 9377.0,
+   "pts": 9990.0,
+   "pct": 6.54,
+   "volume": 562100,
+   "turnover_yen": 5615379000.0
+  },
+  {
+   "code": "6993",
+   "name": "大黒屋",
+   "badge": "東Ｓ",
+   "close_k": 53.0,
+   "pts": 56.4,
+   "pct": 6.42,
+   "volume": 333400,
+   "turnover_yen": 18803760.0
+  },
+  {
+   "code": "3082",
+   "name": "きちりＨＤ",
+   "badge": "東Ｓ",
+   "close_k": 992.0,
+   "pts": 1052.2,
+   "pct": 6.07,
+   "volume": 200,
+   "turnover_yen": 210440.0
+  },
+  {
+   "code": "4572",
+   "name": "カルナバイオ",
+   "badge": "東Ｇ",
+   "close_k": 309.0,
+   "pts": 327.0,
+   "pct": 5.83,
+   "volume": 200,
+   "turnover_yen": 65400.0
+  },
+  {
+   "code": "3113",
+   "name": "ＵＮＩＶＡ",
+   "badge": "東Ｓ",
+   "close_k": 72.0,
+   "pts": 76.0,
+   "pct": 5.56,
+   "volume": 100,
+   "turnover_yen": 7600.0
+  },
+  {
+   "code": "665A",
+   "name": "ｉＦ累進高配",
+   "badge": "東Ｅ",
+   "close_k": 1986.0,
+   "pts": 2085.0,
+   "pct": 4.98,
+   "volume": 30,
+   "turnover_yen": 62550.0
+  },
+  {
+   "code": "2910",
+   "name": "Ｒフィールド",
+   "badge": "東Ｐ",
+   "close_k": 1440.0,
+   "pts": 1510.0,
+   "pct": 4.86,
+   "volume": 1100,
+   "turnover_yen": 1661000.0
+  },
+  {
+   "code": "4260",
+   "name": "ハイブリッド",
+   "badge": "東Ｇ",
+   "close_k": 270.0,
+   "pts": 283.0,
+   "pct": 4.81,
+   "volume": 26000,
+   "turnover_yen": 7358000.0
+  },
+  {
+   "code": "3911",
+   "name": "Ａｉｍｉｎｇ",
+   "badge": "東Ｓ",
+   "close_k": 181.0,
+   "pts": 189.7,
+   "pct": 4.81,
+   "volume": 1600,
+   "turnover_yen": 303520.0
+  },
+  {
+   "code": "6622",
+   "name": "ダイヘン",
+   "badge": "東Ｐ",
+   "close_k": 2215.0,
+   "pts": 2320.0,
+   "pct": 4.74,
+   "volume": 2400,
+   "turnover_yen": 5568000.0
+  },
+  {
+   "code": "4563",
+   "name": "アンジェス",
+   "badge": "東Ｇ",
+   "close_k": 32.0,
+   "pts": 33.5,
+   "pct": 4.69,
+   "volume": 87000,
+   "turnover_yen": 2914500.0
+  },
+  {
+   "code": "6145",
+   "name": "ＮＩＴＴＯＫ",
+   "badge": "東Ｓ",
+   "close_k": 4040.0,
+   "pts": 4220.0,
+   "pct": 4.46,
+   "volume": 200,
+   "turnover_yen": 844000.0
+  },
+  {
+   "code": "281A",
+   "name": "インフォメテ",
+   "badge": "東Ｇ",
+   "close_k": 430.0,
+   "pts": 448.0,
+   "pct": 4.19,
+   "volume": 10700,
+   "turnover_yen": 4793600.0
+  },
+  {
+   "code": "5801",
+   "name": "古河電",
+   "badge": "東Ｐ",
+   "close_k": 2045.5,
+   "pts": 2130.0,
+   "pct": 4.13,
+   "volume": 99800,
+   "turnover_yen": 212574000.0
+  },
+  {
+   "code": "247A",
+   "name": "Ａｉロボ",
+   "badge": "東Ｇ",
+   "close_k": 360.0,
+   "pts": 374.0,
+   "pct": 3.89,
+   "volume": 10500,
+   "turnover_yen": 3927000.0
+  },
+  {
+   "code": "4438",
+   "name": "Ｗｅｌｂｙ",
+   "badge": "東Ｇ",
+   "close_k": 262.0,
+   "pts": 272.0,
+   "pct": 3.82,
+   "volume": 100,
+   "turnover_yen": 27200.0
+  },
+  {
+   "code": "6324",
+   "name": "ハーモニック",
+   "badge": "東Ｐ",
+   "close_k": 4624.0,
+   "pts": 4799.0,
+   "pct": 3.78,
+   "volume": 5100,
+   "turnover_yen": 24474900.0
+  },
+  {
+   "code": "1783",
+   "name": "ファンタジス",
+   "badge": "東Ｓ",
+   "close_k": 55.0,
+   "pts": 57.0,
+   "pct": 3.64,
+   "volume": 9600,
+   "turnover_yen": 547200.0
+  },
+  {
+   "code": "9127",
+   "name": "玉井船",
+   "badge": "東Ｓ",
+   "close_k": 3350.0,
+   "pts": 3470.0,
+   "pct": 3.58,
+   "volume": 100,
+   "turnover_yen": 347000.0
+  },
+  {
+   "code": "3664",
+   "name": "ＷＩＺＥ",
+   "badge": "東Ｇ",
+   "close_k": 14.0,
+   "pts": 14.5,
+   "pct": 3.57,
+   "volume": 137500,
+   "turnover_yen": 1993750.0
+  },
+  {
+   "code": "8035",
+   "name": "東エレク",
+   "badge": "東Ｐ",
+   "close_k": 8078.0,
+   "pts": 8335.0,
+   "pct": 3.18,
+   "volume": 84700,
+   "turnover_yen": 705974500.0
+  },
+  {
+   "code": "9704",
+   "name": "アゴーラＨＧ",
+   "badge": "東Ｓ",
+   "close_k": 19.0,
+   "pts": 19.6,
+   "pct": 3.16,
+   "volume": 3400,
+   "turnover_yen": 66640.0
+  },
+  {
+   "code": "213A",
+   "name": "上場半導体株",
+   "badge": "東Ｅ",
+   "close_k": 283.1,
+   "pts": 292.0,
+   "pct": 3.14,
+   "volume": 1230,
+   "turnover_yen": 359160.0
+  },
+  {
+   "code": "130A",
+   "name": "ウェリタス",
+   "badge": "東Ｇ",
+   "close_k": 234.0,
+   "pts": 241.3,
+   "pct": 3.12,
+   "volume": 400,
+   "turnover_yen": 96520.0
+  },
+  {
+   "code": "6184",
+   "name": "鎌倉新書",
+   "badge": "東Ｐ",
+   "close_k": 586.0,
+   "pts": 604.0,
+   "pct": 3.07,
+   "volume": 100,
+   "turnover_yen": 60400.0
+  }
+ ]
+}
