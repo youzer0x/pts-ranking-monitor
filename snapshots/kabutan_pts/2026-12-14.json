@@ -1,0 +1,347 @@
+{
+ "session_date": "2026-12-14",
+ "fetched_at": "2026-12-15 06:06 JST",
+ "min_pct": 3.0,
+ "rows": [
+  {
+   "code": "7603",
+   "name": "ジーイエット",
+   "badge": "東Ｓ",
+   "close_k": 18.0,
+   "pts": 45.9,
+   "pct": 155.0,
+   "volume": 89300,
+   "turnover_yen": 4098870.0
+  },
+  {
+   "code": "3664",
+   "name": "ＷＩＺＥ",
+   "badge": "東Ｇ",
+   "close_k": 15.0,
+   "pts": 19.0,
+   "pct": 26.67,
+   "volume": 3614100,
+   "turnover_yen": 68667900.0
+  },
+  {
+   "code": "9160",
+   "name": "オンザページ",
+   "badge": "東Ｓ",
+   "close_k": 310.0,
+   "pts": 390.0,
+   "pct": 25.81,
+   "volume": 200,
+   "turnover_yen": 78000.0
+  },
+  {
+   "code": "3441",
+   "name": "山王",
+   "badge": "東Ｓ",
+   "close_k": 1520.0,
+   "pts": 1885.0,
+   "pct": 24.01,
+   "volume": 26600,
+   "turnover_yen": 50141000.0
+  },
+  {
+   "code": "286A",
+   "name": "ユカリア",
+   "badge": "東Ｇ",
+   "close_k": 721.0,
+   "pts": 871.0,
+   "pct": 20.8,
+   "volume": 1700,
+   "turnover_yen": 1480700.0
+  },
+  {
+   "code": "460A",
+   "name": "ＢＲＡＮＵ",
+   "badge": "東Ｇ",
+   "close_k": 1210.0,
+   "pts": 1407.0,
+   "pct": 16.28,
+   "volume": 9100,
+   "turnover_yen": 12803700.0
+  },
+  {
+   "code": "6037",
+   "name": "楽待",
+   "badge": "東Ｓ",
+   "close_k": 950.0,
+   "pts": 1100.0,
+   "pct": 15.79,
+   "volume": 5900,
+   "turnover_yen": 6490000.0
+  },
+  {
+   "code": "7793",
+   "name": "イメージＭ",
+   "badge": "東Ｇ",
+   "close_k": 1650.0,
+   "pts": 1831.9,
+   "pct": 11.02,
+   "volume": 700,
+   "turnover_yen": 1282330.0
+  },
+  {
+   "code": "9621",
+   "name": "建設技研",
+   "badge": "東Ｐ",
+   "close_k": 3125.0,
+   "pts": 3448.5,
+   "pct": 10.35,
+   "volume": 300,
+   "turnover_yen": 1034550.0
+  },
+  {
+   "code": "7886",
+   "name": "ヤマトモビＭ",
+   "badge": "東Ｓ",
+   "close_k": 349.0,
+   "pts": 383.0,
+   "pct": 9.74,
+   "volume": 14100,
+   "turnover_yen": 5400300.0
+  },
+  {
+   "code": "4552",
+   "name": "ＪＣＲファ",
+   "badge": "東Ｐ",
+   "close_k": 563.0,
+   "pts": 615.5,
+   "pct": 9.33,
+   "volume": 79000,
+   "turnover_yen": 48624500.0
+  },
+  {
+   "code": "3772",
+   "name": "ウェルス",
+   "badge": "東Ｓ",
+   "close_k": 1073.0,
+   "pts": 1172.0,
+   "pct": 9.23,
+   "volume": 100,
+   "turnover_yen": 117200.0
+  },
+  {
+   "code": "3137",
+   "name": "ファンデリー",
+   "badge": "東Ｓ",
+   "close_k": 183.0,
+   "pts": 198.5,
+   "pct": 8.47,
+   "volume": 84100,
+   "turnover_yen": 16693850.0
+  },
+  {
+   "code": "4934",
+   "name": "Ｐアンチエイ",
+   "badge": "東Ｇ",
+   "close_k": 512.0,
+   "pts": 555.0,
+   "pct": 8.4,
+   "volume": 500,
+   "turnover_yen": 277500.0
+  },
+  {
+   "code": "2656",
+   "name": "ベクターＨＤ",
+   "badge": "東Ｓ",
+   "close_k": 143.0,
+   "pts": 155.0,
+   "pct": 8.39,
+   "volume": 800,
+   "turnover_yen": 124000.0
+  },
+  {
+   "code": "5572",
+   "name": "リッジアイ",
+   "badge": "東Ｇ",
+   "close_k": 3070.0,
+   "pts": 3305.0,
+   "pct": 7.65,
+   "volume": 6900,
+   "turnover_yen": 22804500.0
+  },
+  {
+   "code": "4572",
+   "name": "カルナバイオ",
+   "badge": "東Ｇ",
+   "close_k": 341.0,
+   "pts": 366.9,
+   "pct": 7.6,
+   "volume": 26800,
+   "turnover_yen": 9832920.0
+  },
+  {
+   "code": "4563",
+   "name": "アンジェス",
+   "badge": "東Ｇ",
+   "close_k": 31.0,
+   "pts": 33.3,
+   "pct": 7.42,
+   "volume": 201400,
+   "turnover_yen": 6706619.999999999
+  },
+  {
+   "code": "3858",
+   "name": "ユビＡＩ",
+   "badge": "東Ｓ",
+   "close_k": 600.0,
+   "pts": 641.0,
+   "pct": 6.83,
+   "volume": 88800,
+   "turnover_yen": 56920800.0
+  },
+  {
+   "code": "504A",
+   "name": "イノバセル",
+   "badge": "東Ｇ",
+   "close_k": 448.0,
+   "pts": 471.7,
+   "pct": 5.29,
+   "volume": 1500,
+   "turnover_yen": 707550.0
+  },
+  {
+   "code": "2673",
+   "name": "夢みつけ隊",
+   "badge": "東Ｓ",
+   "close_k": 84.0,
+   "pts": 88.0,
+   "pct": 4.76,
+   "volume": 300,
+   "turnover_yen": 26400.0
+  },
+  {
+   "code": "6619",
+   "name": "ＷＳＣＯＰＥ",
+   "badge": "東Ｐ",
+   "close_k": 71.0,
+   "pts": 73.7,
+   "pct": 3.8,
+   "volume": 11200,
+   "turnover_yen": 825440.0
+  },
+  {
+   "code": "7771",
+   "name": "日本精密",
+   "badge": "東Ｓ",
+   "close_k": 161.0,
+   "pts": 167.0,
+   "pct": 3.73,
+   "volume": 200,
+   "turnover_yen": 33400.0
+  },
+  {
+   "code": "4437",
+   "name": "ＧＤＨ",
+   "badge": "東Ｇ",
+   "close_k": 598.0,
+   "pts": 620.0,
+   "pct": 3.68,
+   "volume": 200,
+   "turnover_yen": 124000.0
+  },
+  {
+   "code": "2769",
+   "name": "ヴィレッジＶ",
+   "badge": "東Ｓ",
+   "close_k": 806.0,
+   "pts": 835.5,
+   "pct": 3.66,
+   "volume": 200,
+   "turnover_yen": 167100.0
+  },
+  {
+   "code": "4446",
+   "name": "リンクユーＧ",
+   "badge": "東Ｓ",
+   "close_k": 603.0,
+   "pts": 625.0,
+   "pct": 3.65,
+   "volume": 2200,
+   "turnover_yen": 1375000.0
+  },
+  {
+   "code": "206A",
+   "name": "ＰＲＩＳＭバ",
+   "badge": "東Ｇ",
+   "close_k": 56.0,
+   "pts": 58.0,
+   "pct": 3.57,
+   "volume": 100,
+   "turnover_yen": 5800.0
+  },
+  {
+   "code": "4582",
+   "name": "シンバイオ",
+   "badge": "東Ｇ",
+   "close_k": 145.0,
+   "pts": 150.0,
+   "pct": 3.45,
+   "volume": 683300,
+   "turnover_yen": 102495000.0
+  },
+  {
+   "code": "8946",
+   "name": "エイシアンＳ",
+   "badge": "東Ｓ",
+   "close_k": 61.0,
+   "pts": 63.0,
+   "pct": 3.28,
+   "volume": 5100,
+   "turnover_yen": 321300.0
+  },
+  {
+   "code": "2301",
+   "name": "学情",
+   "badge": "東Ｐ",
+   "close_k": 1617.0,
+   "pts": 1669.9,
+   "pct": 3.27,
+   "volume": 14600,
+   "turnover_yen": 24380540.0
+  },
+  {
+   "code": "4891",
+   "name": "ティムス",
+   "badge": "東Ｇ",
+   "close_k": 138.0,
+   "pts": 142.5,
+   "pct": 3.26,
+   "volume": 2100,
+   "turnover_yen": 299250.0
+  },
+  {
+   "code": "9425",
+   "name": "ＲｅＹｕｕ",
+   "badge": "東Ｓ",
+   "close_k": 155.0,
+   "pts": 160.0,
+   "pct": 3.23,
+   "volume": 24900,
+   "turnover_yen": 3984000.0
+  },
+  {
+   "code": "4772",
+   "name": "ＳＭＥＪ",
+   "badge": "東Ｇ",
+   "close_k": 59.0,
+   "pts": 60.9,
+   "pct": 3.22,
+   "volume": 100,
+   "turnover_yen": 6090.0
+  },
+  {
+   "code": "5975",
+   "name": "東プレ",
+   "badge": "東Ｐ",
+   "close_k": 3130.0,
+   "pts": 3224.0,
+   "pct": 3.0,
+   "volume": 500,
+   "turnover_yen": 1612000.0
+  }
+ ]
+}
