@@ -1,0 +1,633 @@
+{
+  "session_date": "2026-12-14",
+  "next_date": "2026-12-15",
+  "session_window": "2026-12-14 17:00 → 2026-12-15 06:00 JST",
+  "generated_at": "2026-12-15 06:07 JST",
+  "criteria": {
+    "min_pct": 3.0,
+    "min_turnover_yen": 10000000,
+    "min_mcap_oku": 100,
+    "max_rows": 20,
+    "mcap_method": "jquants_valuation"
+  },
+  "counts": {
+    "qualifying": 4,
+    "published": 4,
+    "capped": 0,
+    "dropped_turnover": 25,
+    "dropped_mcap": 5
+  },
+  "rows": [
+    {
+      "code": "4552",
+      "name": "ＪＣＲファーマ",
+      "market": "プライム",
+      "mcap_oku": 688,
+      "mcap_source": "jquants",
+      "pct": 9.33,
+      "pts": 615.5,
+      "close": 563.0,
+      "volume": 79000,
+      "turnover_yen": 48624500,
+      "turnover_m": 48.6,
+      "disclosures": [],
+      "factor": "14日午後1時ごろ発表の、日本創薬支援（政投銀設立）による創薬パイプラインファイナンス（JR-141のグローバル開発に最大20億円、givinostatの承認・上市に最大15億円を拠出）を好感した買いが、後場に上げ幅を広げ563円で引けた後のPTSでも続いたとみられる（[JCRのIR（JR-141）](https://www.jcrpharm.co.jp/news/002570.html)、[JCRのIR（givinostat）](https://www.jcrpharm.co.jp/news/002571.html)、[株探](https://s.kabutan.jp/news/n202612140573/)）。同社は今期の業績予想に織り込み済みとしている。",
+      "factor_kind": "テーマ",
+      "rank": 1,
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-14T15:32:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・１４日＞（大引け）＝ＪＣＲファ、東名、巴工業など",
+          "url": "https://kabutan.jp/stock/news?code=4552&b=n202612140780"
+        },
+        {
+          "datetime": "2026-12-14T13:23:00+09:00",
+          "category": "材料",
+          "title": "ＪＣＲファは後場上げ幅拡大、日本創薬支援と創薬パイプラインファイナンスを活用した取り組みを開始",
+          "url": "https://kabutan.jp/stock/news?code=4552&b=n202612140573"
+        },
+        {
+          "datetime": "2026-12-14T13:00:00+09:00",
+          "category": "開示",
+          "title": "JCR Pharmaceuticals and Japan Drug Development Initiative Collaborate to Support Commercialization of Givinostat in Japan",
+          "url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214595711/"
+        },
+        {
+          "datetime": "2026-12-14T13:00:00+09:00",
+          "category": "開示",
+          "title": "JCR Pharmaceuticals and Japan Drug Development Initiative Collaborate to Support Global Development of JR-141",
+          "url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214595710/"
+        },
+        {
+          "datetime": "2026-12-14T13:00:00+09:00",
+          "category": "開示",
+          "title": "ＪＣＲファーマと日本創薬支援、創薬パイプラインファイナンスを活用したgivinostatについての取り組みを開始",
+          "url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214595709/"
+        },
+        {
+          "datetime": "2026-12-14T13:00:00+09:00",
+          "category": "開示",
+          "title": "ＪＣＲファーマと日本創薬支援、創薬パイプラインファイナンスを活用した JR-141についての取り組みを開始",
+          "url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214595708/"
+        },
+        {
+          "datetime": "2026-11-30T13:00:00+09:00",
+          "category": "開示",
+          "title": "既存製剤グロウジェクト皮下注12mg 用量比較を目的とした臨床第3相試験の参加者登録完了のお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261130/140120261130588539/"
+        },
+        {
+          "datetime": "2026-11-30T13:00:00+09:00",
+          "category": "開示",
+          "title": "JCR Completes Patient Enrollment in Phase III Dose Comparison Study of GROWJECTin Japan",
+          "url": "https://kabutan.jp/disclosures/pdf/20261130/140120261130588530/"
+        }
+      ]
+    },
+    {
+      "code": "5572",
+      "name": "Ｒｉｄｇｅ−ｉ",
+      "market": "グロース",
+      "mcap_oku": 132,
+      "mcap_source": "jquants",
+      "pct": 7.65,
+      "pts": 3305.0,
+      "close": 3070.0,
+      "volume": 6900,
+      "turnover_yen": 22804500,
+      "turnover_m": 22.8,
+      "disclosures": [],
+      "factor": "11日引け後に発表した8-10月期決算（経常4.4倍）と27年7月期予想の上方修正（通期経常6.3億→8.5億円）を好感し、14日はストップ高配分（3,070円）で1万1,700株の買い注文を残して引けた。PTSでもその買いが続いたとみられる。生成AI需要の拡大や案件の大型化が背景（[業績予想の修正](https://www.release.tdnet.info/inbs/140120261211595483.pdf)、[株探](https://s.kabutan.jp/news/k202612110071/)、[株探](https://s.kabutan.jp/news/n202612140805/)、[株探](https://s.kabutan.jp/news/n202612140820/)）。",
+      "factor_kind": "テーマ",
+      "rank": 2,
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-14T15:44:11+09:00",
+          "category": "材料",
+          "title": "新興市場銘柄ダイジェスト:カルナバイオが急騰、リッジアイがストップ高",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612140820"
+        },
+        {
+          "datetime": "2026-12-14T15:40:04+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 6 銘柄　　S安＝ 1 銘柄　(12月14日)",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612140805"
+        },
+        {
+          "datetime": "2026-12-14T15:32:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・１４日＞（大引け）＝ＪＣＲファ、東名、巴工業など",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612140780"
+        },
+        {
+          "datetime": "2026-12-14T14:19:00+09:00",
+          "category": "材料",
+          "title": "＜みんかぶ・個人投資家の予想から＞＝「買い予想数上昇」１位にリッジアイ",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612140698"
+        },
+        {
+          "datetime": "2026-12-14T13:56:02+09:00",
+          "category": "材料",
+          "title": "リッジアイ---ストップ高買い気配、生成AI需要拡大で中間・通期業績予想を上方修正",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612140637"
+        },
+        {
+          "datetime": "2026-12-14T11:32:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・１４日＞（前引け）＝カルナバイオ、リッジアイ、シルバライフ",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612140416"
+        },
+        {
+          "datetime": "2026-12-14T09:13:00+09:00",
+          "category": "材料",
+          "title": "リッジアイがカイ気配スタート、案件大型化などで２７年７月期業績予想を上方修正",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612140199"
+        },
+        {
+          "datetime": "2026-12-14T08:31:43+09:00",
+          "category": "材料",
+          "title": "リッジアイ、スクエニＨＤ◆今日のフィスコ注目銘柄◆",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612140061"
+        },
+        {
+          "datetime": "2026-12-11T19:09:07+09:00",
+          "category": "注目",
+          "title": "★本日の【イチオシ決算】 リッジアイ、シルバライフ、スペース (12月11日)",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612111268"
+        },
+        {
+          "datetime": "2026-12-11T17:05:41+09:00",
+          "category": "注目",
+          "title": "★本日の【サプライズ決算】速報 (12月11日)",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=n202612111161"
+        },
+        {
+          "datetime": "2026-12-11T16:30:00+09:00",
+          "category": "決算",
+          "title": "リッジアイ、今期経常を35％上方修正・最高益予想を上乗せ",
+          "url": "https://kabutan.jp/stock/news?code=5572&b=k202612110071"
+        },
+        {
+          "datetime": "2026-12-11T16:30:00+09:00",
+          "category": "開示",
+          "title": "譲渡制限付株式報酬としての新株式発行に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261211/140120261211595494/"
+        }
+      ]
+    },
+    {
+      "code": "4582",
+      "name": "シンバイオ製薬",
+      "market": "グロース",
+      "mcap_oku": 162,
+      "mcap_source": "jquants",
+      "pct": 3.45,
+      "pts": 150.0,
+      "close": 145.0,
+      "volume": 683300,
+      "turnover_yen": 102495000,
+      "turnover_m": 102.5,
+      "disclosures": [],
+      "factor": "12月9日にBCV（ブリンシドホビル）のPML対象第2相試験で、12症例を対象とした独立委員会の安全性評価が良好と開示され（[シンバイオ製薬IR](https://www.symbiopharma.com/news/pdf/20261209.pdf)）、好感した買いで急騰した（[株探（話題株ダイジェスト）](https://kabutan.jp/news/marketnews/?b=n202612120129)）。この流れが続くなか、14日はバイオ関連株への物色も並走して17.9%高の145円で引け（[株探（グロース市況）](https://kabutan.jp/news/marketnews/?b=n202612141008)）、夜間取引は150円と終値を3.45%上回った。",
+      "factor_kind": "テーマ",
+      "rank": 3,
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-12T08:50:00+09:00",
+          "category": "注目",
+          "title": "今週の【話題株ダイジェスト】 モンラボ、ＨｉＪｏＪｏ、シンバイオ (12月7日～11日)",
+          "url": "https://kabutan.jp/stock/news?code=4582&b=n202612120129"
+        },
+        {
+          "datetime": "2026-12-10T11:30:00+09:00",
+          "category": "開示",
+          "title": "第三者割当により発行された第70回新株予約権（行使価額修正条項付）の行使完了及び月間行使状況に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261210/140120261210594359/"
+        },
+        {
+          "datetime": "2026-12-09T16:19:59+09:00",
+          "category": "材料",
+          "title": "新興市場銘柄ダイジェスト:シンバイオ製薬が大幅反発、アライドアーキが続落",
+          "url": "https://kabutan.jp/stock/news?code=4582&b=n202612090972"
+        },
+        {
+          "datetime": "2026-12-09T15:40:04+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 8 銘柄　　S安＝ 1 銘柄　(12月9日)",
+          "url": "https://kabutan.jp/stock/news?code=4582&b=n202612090863"
+        },
+        {
+          "datetime": "2026-12-09T15:32:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・９日＞（大引け）＝シンバイオ、資生堂、フィナＨＤなど",
+          "url": "https://kabutan.jp/stock/news?code=4582&b=n202612090837"
+        },
+        {
+          "datetime": "2026-12-09T14:00:03+09:00",
+          "category": "材料",
+          "title": "シンバイオ製薬---大幅に4日ぶり反発、ブリンシドホビルの第2相臨床試験、良好な安全性評価",
+          "url": "https://kabutan.jp/stock/news?code=4582&b=n202612090736"
+        },
+        {
+          "datetime": "2026-12-09T12:34:00+09:00",
+          "category": "材料",
+          "title": "シンバイオは一時Ｓ高、ＰＭＬ対象とするＢＣＶの第２相臨床試験で安全性評価が良好",
+          "url": "https://kabutan.jp/stock/news?code=4582&b=n202612090579"
+        },
+        {
+          "datetime": "2026-12-09T11:00:00+09:00",
+          "category": "開示",
+          "title": "ブリンシドホビル（BCV）の進行性多巣性白質脳症（PML）を対象とした第2相臨床試験の登録進捗と良好な安全性評価の報告",
+          "url": "https://kabutan.jp/disclosures/pdf/20261209/140120261209593586/"
+        },
+        {
+          "datetime": "2026-12-08T15:30:00+09:00",
+          "category": "開示",
+          "title": "第三者割当により発行された第70回新株予約権（行使価額修正条項付）の大量行使に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261208/140120261208593332/"
+        },
+        {
+          "datetime": "2026-12-07T09:07:00+09:00",
+          "category": "開示",
+          "title": "ブリンシドホビル（BCV）、英国MHRAと申請前相談を実施",
+          "url": "https://kabutan.jp/disclosures/pdf/20261207/140120261207592294/"
+        },
+        {
+          "datetime": "2026-12-02T15:30:00+09:00",
+          "category": "開示",
+          "title": "第三者割当により発行された第70回新株予約権（行使価額修正条項付）の大量行使に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261202/140120261202590778/"
+        },
+        {
+          "datetime": "2026-12-01T15:35:00+09:00",
+          "category": "開示",
+          "title": "第三者割当により発行された第70回新株予約権及び第71回新株予約権（行使価額修正条項付）の月間行使状況に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261201/140120261201590053/"
+        }
+      ]
+    },
+    {
+      "code": "2301",
+      "name": "学情",
+      "market": "プライム",
+      "mcap_oku": 214,
+      "mcap_source": "jquants",
+      "pct": 3.27,
+      "pts": 1669.9,
+      "close": 1617.0,
+      "volume": 14600,
+      "turnover_yen": 24380540,
+      "turnover_m": 24.4,
+      "disclosures": [
+        {
+          "time": "15:30",
+          "code": "2301",
+          "name": "学情",
+          "title": "2026年10月期 決算短信〔日本基準〕（非連結）",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261209594129.pdf"
+        },
+        {
+          "time": "15:30",
+          "code": "2301",
+          "name": "学情",
+          "title": "2026年10月期 決算説明資料",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596002.pdf"
+        },
+        {
+          "time": "15:30",
+          "code": "2301",
+          "name": "学情",
+          "title": "中期経営計画の策定に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596009.pdf"
+        },
+        {
+          "time": "15:30",
+          "code": "2301",
+          "name": "学情",
+          "title": "剰余金の配当に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596014.pdf"
+        },
+        {
+          "time": "15:30",
+          "code": "2301",
+          "name": "学情",
+          "title": "株主還元に関する基本方針の変更及び2028年３月期配当予想に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596015.pdf"
+        },
+        {
+          "time": "15:30",
+          "code": "2301",
+          "name": "学情",
+          "title": "自己株式の消却に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596019.pdf"
+        },
+        {
+          "time": "15:30",
+          "code": "2301",
+          "name": "学情",
+          "title": "決算期（事業年度の末日）の変更および定款の一部変更に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596043.pdf"
+        },
+        {
+          "time": "15:30",
+          "code": "2301",
+          "name": "学情",
+          "title": "第49期 定時株主総会の付議議案に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596045.pdf"
+        }
+      ],
+      "factor": "12/14 15:30に2026年10月期決算と中期経営計画の策定、株主還元方針の変更・配当予想、自己株式の消却、決算期変更を同時に開示。決算期変更後の今期経常は31億円と伝わり、株主還元強化を好感した買いが入ったとみられる。",
+      "factor_kind": "開示",
+      "rank": 4,
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-14T15:30:00+09:00",
+          "category": "決算",
+          "title": "学情、決算期変更する今期経常は31億円へ",
+          "url": "https://kabutan.jp/stock/news?code=2301&b=k202612140029"
+        },
+        {
+          "datetime": "2026-12-14T15:30:00+09:00",
+          "category": "開示",
+          "title": "[Summary] Notice Concerning Formulation of Medium-Term Management Plan",
+          "url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214596231/"
+        },
+        {
+          "datetime": "2026-12-14T15:30:00+09:00",
+          "category": "開示",
+          "title": "Notice Concerning Proposals for the 49th Ordinary General Meeting of Shareholders",
+          "url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214596093/"
+        },
+        {
+          "datetime": "2026-12-14T15:30:00+09:00",
+          "category": "開示",
+          "title": "Notice Concerning Change of Accounting Period (Fiscal Year-End Date) and Partial Amendments to the Articles of Incorporation",
+          "url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214596088/"
+        },
+        {
+          "datetime": "2026-12-14T15:30:00+09:00",
+          "category": "開示",
+          "title": "Notice Concerning the Cancellation of Treasury Shares",
+          "url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214596060/"
+        },
+        {
+          "datetime": "2026-12-14T15:30:00+09:00",
+          "category": "開示",
+          "title": "Notice Concerning Changes to the Basic Policy on Shareholder Returns and Dividend Forecast for the Fiscal Year Ending March 2028",
+          "url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214596059/"
+        },
+        {
+          "datetime": "2026-12-14T15:30:00+09:00",
+          "category": "開示",
+          "title": "Notice Concerning Dividends of Surplus",
+          "url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214596058/"
+        },
+        {
+          "datetime": "2026-12-14T15:30:00+09:00",
+          "category": "開示",
+          "title": "Summary of Financial Results Briefing Materials for the Fiscal Year Ended October 2026",
+          "url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214596049/"
+        },
+        {
+          "datetime": "2026-12-14T15:30:00+09:00",
+          "category": "開示",
+          "title": "第49期 定時株主総会の付議議案に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214596045/"
+        },
+        {
+          "datetime": "2026-12-14T15:30:00+09:00",
+          "category": "開示",
+          "title": "決算期（事業年度の末日）の変更および定款の一部変更に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214596043/"
+        },
+        {
+          "datetime": "2026-12-14T15:30:00+09:00",
+          "category": "開示",
+          "title": "自己株式の消却に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214596019/"
+        },
+        {
+          "datetime": "2026-12-14T15:30:00+09:00",
+          "category": "開示",
+          "title": "株主還元に関する基本方針の変更及び2028年３月期配当予想に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214596015/"
+        }
+      ]
+    }
+  ],
+  "dropped_turnover": [
+    {
+      "code": "7603",
+      "name": "ジーイエット",
+      "pct": 155.0,
+      "turnover_m": 4.1,
+      "volume": 89300
+    },
+    {
+      "code": "9160",
+      "name": "オンザページ",
+      "pct": 25.81,
+      "turnover_m": 0.1,
+      "volume": 200
+    },
+    {
+      "code": "286A",
+      "name": "ユカリア",
+      "pct": 20.8,
+      "turnover_m": 1.5,
+      "volume": 1700
+    },
+    {
+      "code": "6037",
+      "name": "楽待",
+      "pct": 15.79,
+      "turnover_m": 6.5,
+      "volume": 5900
+    },
+    {
+      "code": "7793",
+      "name": "イメージ・マジック",
+      "pct": 11.02,
+      "turnover_m": 1.3,
+      "volume": 700
+    },
+    {
+      "code": "9621",
+      "name": "建設技術研究所",
+      "pct": 10.35,
+      "turnover_m": 1.0,
+      "volume": 300
+    },
+    {
+      "code": "7886",
+      "name": "ヤマト　モビリティ　＆　Ｍｆｇ．",
+      "pct": 9.74,
+      "turnover_m": 5.4,
+      "volume": 14100
+    },
+    {
+      "code": "3772",
+      "name": "ウェルス・マネジメント",
+      "pct": 9.23,
+      "turnover_m": 0.1,
+      "volume": 100
+    },
+    {
+      "code": "4934",
+      "name": "プレミアアンチエイジング",
+      "pct": 8.4,
+      "turnover_m": 0.3,
+      "volume": 500
+    },
+    {
+      "code": "2656",
+      "name": "ベクターホールディングス",
+      "pct": 8.39,
+      "turnover_m": 0.1,
+      "volume": 800
+    },
+    {
+      "code": "4572",
+      "name": "カルナバイオサイエンス",
+      "pct": 7.6,
+      "turnover_m": 9.8,
+      "volume": 26800
+    },
+    {
+      "code": "4563",
+      "name": "アンジェス",
+      "pct": 7.42,
+      "turnover_m": 6.7,
+      "volume": 201400
+    },
+    {
+      "code": "504A",
+      "name": "イノバセル",
+      "pct": 5.29,
+      "turnover_m": 0.7,
+      "volume": 1500
+    },
+    {
+      "code": "2673",
+      "name": "夢みつけ隊",
+      "pct": 4.76,
+      "turnover_m": 0.0,
+      "volume": 300
+    },
+    {
+      "code": "6619",
+      "name": "ダブル・スコープ",
+      "pct": 3.8,
+      "turnover_m": 0.8,
+      "volume": 11200
+    },
+    {
+      "code": "7771",
+      "name": "日本精密",
+      "pct": 3.73,
+      "turnover_m": 0.0,
+      "volume": 200
+    },
+    {
+      "code": "4437",
+      "name": "ｇｏｏｄｄａｙｓホールディングス",
+      "pct": 3.68,
+      "turnover_m": 0.1,
+      "volume": 200
+    },
+    {
+      "code": "2769",
+      "name": "ヴィレッジヴァンガードコーポレーション",
+      "pct": 3.66,
+      "turnover_m": 0.2,
+      "volume": 200
+    },
+    {
+      "code": "4446",
+      "name": "Ｌｉｎｋ−Ｕグループ",
+      "pct": 3.65,
+      "turnover_m": 1.4,
+      "volume": 2200
+    },
+    {
+      "code": "206A",
+      "name": "ＰＲＩＳＭ　ＢｉｏＬａｂ",
+      "pct": 3.57,
+      "turnover_m": 0.0,
+      "volume": 100
+    },
+    {
+      "code": "8946",
+      "name": "ＡＳＩＡＮ　ＳＴＡＲ",
+      "pct": 3.28,
+      "turnover_m": 0.3,
+      "volume": 5100
+    },
+    {
+      "code": "4891",
+      "name": "ティムス",
+      "pct": 3.26,
+      "turnover_m": 0.3,
+      "volume": 2100
+    },
+    {
+      "code": "9425",
+      "name": "ＲｅＹｕｕ　Ｊａｐａｎ",
+      "pct": 3.23,
+      "turnover_m": 4.0,
+      "volume": 24900
+    },
+    {
+      "code": "4772",
+      "name": "ＳＭ　ＥＮＴＥＲＴＡＩＮＭＥＮＴ　ＪＡＰＡＮ",
+      "pct": 3.22,
+      "turnover_m": 0.0,
+      "volume": 100
+    },
+    {
+      "code": "5975",
+      "name": "東プレ",
+      "pct": 3.0,
+      "turnover_m": 1.6,
+      "volume": 500
+    }
+  ],
+  "dropped_mcap": [
+    {
+      "code": "3664",
+      "name": "ＷＩＺＥ",
+      "pct": 26.67,
+      "turnover_m": 68.7,
+      "mcap_oku": 18
+    },
+    {
+      "code": "3441",
+      "name": "山王",
+      "pct": 24.01,
+      "turnover_m": 50.1,
+      "mcap_oku": 64
+    },
+    {
+      "code": "460A",
+      "name": "ＢＲＡＮＵ",
+      "pct": 16.28,
+      "turnover_m": 12.8,
+      "mcap_oku": 55
+    },
+    {
+      "code": "3137",
+      "name": "ファンデリー",
+      "pct": 8.47,
+      "turnover_m": 16.7,
+      "mcap_oku": 23
+    },
+    {
+      "code": "3858",
+      "name": "ユビキタスＡＩ",
+      "pct": 6.83,
+      "turnover_m": 56.9,
+      "mcap_oku": 63
+    }
+  ]
+}
