@@ -1,0 +1,600 @@
+{
+  "session_date": "2026-12-16",
+  "next_date": "2026-12-17",
+  "session_window": "2026-12-16 17:00 → 2026-12-17 06:00 JST",
+  "generated_at": "2026-12-17 06:07 JST",
+  "criteria": {
+    "min_pct": 3.0,
+    "min_turnover_yen": 10000000,
+    "min_mcap_oku": 100,
+    "max_rows": 20,
+    "mcap_method": "jquants_valuation"
+  },
+  "counts": {
+    "qualifying": 5,
+    "published": 5,
+    "capped": 0,
+    "dropped_turnover": 16,
+    "dropped_mcap": 5
+  },
+  "rows": [
+    {
+      "code": "2160",
+      "name": "ジーエヌアイグループ",
+      "market": "グロース",
+      "mcap_oku": 1860,
+      "mcap_source": "jquants",
+      "pct": 14.8,
+      "pts": 3242.0,
+      "close": 2824.0,
+      "volume": 612100,
+      "turnover_yen": 1984428200,
+      "turnover_m": 1984.4,
+      "disclosures": [
+        {
+          "time": "19:30",
+          "code": "2160",
+          "name": "Ｇ－ＧＮＩ",
+          "title": "B型慢性肝炎に起因する肝線維症および初期肝硬変治療薬F351の中国における新薬承認取得に関するお知らせ",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261216597983.pdf"
+        }
+      ],
+      "factor": "12/16 19:30の開示で、B型慢性肝炎に起因する肝線維症・初期肝硬変治療薬F351が中国で新薬承認を取得したと発表した。",
+      "factor_kind": "開示",
+      "rank": 1,
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T19:30:00+09:00",
+          "category": "開示",
+          "title": "Notice Regarding New Drug Approval in China for F351, a Treatment of Chronic Hepatitis B-Associated Liver Fibrosis and Early-Stage Liver Cirrhosis",
+          "url": "https://kabutan.jp/disclosures/pdf/20261216/140120261216598027/"
+        },
+        {
+          "datetime": "2026-12-16T19:30:00+09:00",
+          "category": "開示",
+          "title": "B型慢性肝炎に起因する肝線維症および初期肝硬変治療薬F351の中国における新薬承認取得に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261216/140120261216597983/"
+        },
+        {
+          "datetime": "2026-12-14T17:30:00+09:00",
+          "category": "市況",
+          "title": "明日の株式相場に向けて＝バイオ株から直近ＩＰＯ銘柄に向かう循環物色の波状攻撃",
+          "url": "https://kabutan.jp/stock/news?code=2160&b=n202612141024"
+        },
+        {
+          "datetime": "2026-12-14T15:40:04+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 6 銘柄　　S安＝ 1 銘柄　(12月14日)",
+          "url": "https://kabutan.jp/stock/news?code=2160&b=n202612140805"
+        },
+        {
+          "datetime": "2026-12-08T15:40:16+09:00",
+          "category": "材料",
+          "title": "新興市場銘柄ダイジェスト:ACSLとVISが大幅反発",
+          "url": "https://kabutan.jp/stock/news?code=2160&b=n202612080900"
+        },
+        {
+          "datetime": "2026-12-08T10:23:44+09:00",
+          "category": "材料",
+          "title": "ＧＮＩ---続落、ゼナーアセットがジーエヌアイ株5.10%を保有",
+          "url": "https://kabutan.jp/stock/news?code=2160&b=n202612080386"
+        },
+        {
+          "datetime": "2026-12-07T15:59:02+09:00",
+          "category": "５％",
+          "title": "ジーエヌアイについて、ゼナーアセットマネジメントエルエルピーは保有割合が5％を超えたと報告 [大量保有報告書]",
+          "url": "https://kabutan.jp/stock/news?code=2160&b=n202612071054"
+        },
+        {
+          "datetime": "2026-12-02T17:30:00+09:00",
+          "category": "市況",
+          "title": "明日の株式相場に向けて＝ＡＩ逆襲相場の「死角」と材料株祭りの「勝算」",
+          "url": "https://kabutan.jp/stock/news?code=2160&b=n202612021100"
+        },
+        {
+          "datetime": "2026-12-01T17:35:00+09:00",
+          "category": "市況",
+          "title": "明日の株式相場に向けて＝材料株に躍動気配、個人マネーの新たな主戦場を追う",
+          "url": "https://kabutan.jp/stock/news?code=2160&b=n202612011071"
+        },
+        {
+          "datetime": "2026-11-20T19:00:00+09:00",
+          "category": "開示",
+          "title": "ジーエヌアイグループ、設立25周年 創薬から事業化へ、世界をつなぐ次の成長ステージへ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261120/140120261120584476/"
+        }
+      ]
+    },
+    {
+      "code": "4552",
+      "name": "ＪＣＲファーマ",
+      "market": "プライム",
+      "mcap_oku": 665,
+      "mcap_source": "jquants",
+      "pct": 4.17,
+      "pts": 566.7,
+      "close": 544.0,
+      "volume": 30300,
+      "turnover_yen": 17171010,
+      "turnover_m": 17.2,
+      "disclosures": [],
+      "factor": "16日17時30分（日本時間）に[Business Wire（JIJI PRESS）](https://jen.jiji.com/bw-news/20261215426030/)で配信された、英LifeArcとのアルツハイマー病治療薬候補「LAC-017」の研究提携を材料視した買いとみられる。N末端切断型アミロイドβオリゴマー標的抗体に血液脳関門通過技術「J-Brain Cargo」を適用する前臨床段階の案件で、金銭条件は非開示（[JCRファーマIR](https://www.jcrpharm.co.jp/en/news/002575.html)）。",
+      "factor_kind": "報道",
+      "rank": 2,
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T17:30:00+09:00",
+          "category": "開示",
+          "title": "LifeArc and JCR Pharmaceuticals Partner to Create Novel Blood-Brain Barrier-Penetrating Monoclonal Antibody for the Treatment of Alzheimer's Disease",
+          "url": "https://kabutan.jp/disclosures/pdf/20261216/140120261216597618/"
+        },
+        {
+          "datetime": "2026-12-16T17:30:00+09:00",
+          "category": "開示",
+          "title": "LifeArcとＪＣＲファーマ、アルツハイマー病に対する血液脳関門通過型新規モノクローナル抗体の開発に向けた共同研究を開始",
+          "url": "https://kabutan.jp/disclosures/pdf/20261216/140120261216597611/"
+        },
+        {
+          "datetime": "2026-12-14T15:32:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・１４日＞（大引け）＝ＪＣＲファ、東名、巴工業など",
+          "url": "https://kabutan.jp/stock/news?code=4552&b=n202612140780"
+        },
+        {
+          "datetime": "2026-12-14T13:23:00+09:00",
+          "category": "材料",
+          "title": "ＪＣＲファは後場上げ幅拡大、日本創薬支援と創薬パイプラインファイナンスを活用した取り組みを開始",
+          "url": "https://kabutan.jp/stock/news?code=4552&b=n202612140573"
+        },
+        {
+          "datetime": "2026-12-14T13:00:00+09:00",
+          "category": "開示",
+          "title": "JCR Pharmaceuticals and Japan Drug Development Initiative Collaborate to Support Commercialization of Givinostat in Japan",
+          "url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214595711/"
+        },
+        {
+          "datetime": "2026-12-14T13:00:00+09:00",
+          "category": "開示",
+          "title": "JCR Pharmaceuticals and Japan Drug Development Initiative Collaborate to Support Global Development of JR-141",
+          "url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214595710/"
+        },
+        {
+          "datetime": "2026-12-14T13:00:00+09:00",
+          "category": "開示",
+          "title": "ＪＣＲファーマと日本創薬支援、創薬パイプラインファイナンスを活用したgivinostatについての取り組みを開始",
+          "url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214595709/"
+        },
+        {
+          "datetime": "2026-12-14T13:00:00+09:00",
+          "category": "開示",
+          "title": "ＪＣＲファーマと日本創薬支援、創薬パイプラインファイナンスを活用した JR-141についての取り組みを開始",
+          "url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214595708/"
+        },
+        {
+          "datetime": "2026-11-30T13:00:00+09:00",
+          "category": "開示",
+          "title": "既存製剤グロウジェクト皮下注12mg 用量比較を目的とした臨床第3相試験の参加者登録完了のお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261130/140120261130588539/"
+        },
+        {
+          "datetime": "2026-11-30T13:00:00+09:00",
+          "category": "開示",
+          "title": "JCR Completes Patient Enrollment in Phase III Dose Comparison Study of GROWJECTin Japan",
+          "url": "https://kabutan.jp/disclosures/pdf/20261130/140120261130588530/"
+        }
+      ]
+    },
+    {
+      "code": "2930",
+      "name": "北の達人コーポレーション",
+      "market": "プライム",
+      "mcap_oku": 144,
+      "mcap_source": "jquants",
+      "pct": 3.88,
+      "pts": 107.0,
+      "close": 103.0,
+      "volume": 125600,
+      "turnover_yen": 13439200,
+      "turnover_m": 13.4,
+      "disclosures": [],
+      "factor": "当日固有の材料は確認できず。15日の引け後に27年2月期の営業利益予想を10.6億円から8.9億円へ下方修正し、新規顧客獲得の下振れを嫌気して16日は41円安の103円と急落した。PTSの出来高は約12.6万株と薄く、小幅な戻りにとどまる。",
+      "factor_kind": "テーマ",
+      "rank": 3,
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T15:56:56+09:00",
+          "category": "材料",
+          "title": "本日の注目個別銘柄：インテリW、フィットイージー、オハラなど",
+          "url": "https://kabutan.jp/stock/news?code=2930&b=n202612160983"
+        },
+        {
+          "datetime": "2026-12-16T13:52:11+09:00",
+          "category": "材料",
+          "title": "北の達人---大幅反落、新規顧客獲得下振れで業績予想を下方修正",
+          "url": "https://kabutan.jp/stock/news?code=2930&b=n202612160770"
+        },
+        {
+          "datetime": "2026-12-16T09:30:00+09:00",
+          "category": "材料",
+          "title": "北の達人が急落、顧客獲得数の想定下振れで２７年２月期は一転最終減益の見通し",
+          "url": "https://kabutan.jp/stock/news?code=2930&b=n202612160337"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "修正",
+          "title": "北の達人、今期経常を一転11％減益に下方修正",
+          "url": "https://kabutan.jp/stock/news?code=2930&b=k202612150014"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "Explanatory Material on Revision of Financial Results Forecast",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261214596469/"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "Notice of Revision of Financial Results Forecast",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261214596468/"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "業績予想の修正に関する説明資料",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261214596101/"
+        },
+        {
+          "datetime": "2026-12-15T15:30:00+09:00",
+          "category": "開示",
+          "title": "業績予想の修正に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261215/140120261214595689/"
+        },
+        {
+          "datetime": "2026-10-22T15:30:00+09:00",
+          "category": "開示",
+          "title": "個人投資家向け経営・事業戦略オンライン説明会を開催いたしました",
+          "url": "https://kabutan.jp/disclosures/pdf/20261022/140120261021554130/"
+        },
+        {
+          "datetime": "2026-10-20T15:40:00+09:00",
+          "category": "開示",
+          "title": "機関投資家・アナリスト向け決算説明会を開催いたしました",
+          "url": "https://kabutan.jp/disclosures/pdf/20261020/140120261020553548/"
+        },
+        {
+          "datetime": "2026-10-20T15:40:00+09:00",
+          "category": "開示",
+          "title": "Financial Results Meeting for Institutional Investors and Analysts Held",
+          "url": "https://kabutan.jp/disclosures/pdf/20261020/140120261020553518/"
+        }
+      ]
+    },
+    {
+      "code": "9984",
+      "name": "ソフトバンクグループ",
+      "market": "プライム",
+      "mcap_oku": 214636,
+      "mcap_source": "jquants",
+      "pct": 3.51,
+      "pts": 3898.0,
+      "close": 3766.0,
+      "volume": 317300,
+      "turnover_yen": 1236835400,
+      "turnover_m": 1236.8,
+      "disclosures": [],
+      "factor": "16日の東京市場で米アンソロピック株の上場後最高値更新による連想や米オープンAIの早期上場観測を手掛かりに7.2%高となった流れが継続（[株探](https://kabutan.jp/news/marketnews/?b=n202612160675)）。同日の[株探](https://kabutan.jp/news/marketnews/?b=n202612161115)の市況解説は先物絡みの買い戻し中心とみる。17日5時過ぎ時点で米ナスダック総合が1.7%高、シカゴ日経平均先物も大証終値比755円高と上昇し、これも買いを後押ししたとみられる（[株探](https://kabutan.jp/news/marketnews/?b=n202612170063)）。",
+      "factor_kind": "テーマ",
+      "rank": 4,
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T17:30:00+09:00",
+          "category": "市況",
+          "title": "明日の株式相場に向けて＝銀行株安が語るリスクに耳を傾ける時",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612161115"
+        },
+        {
+          "datetime": "2026-12-16T13:09:00+09:00",
+          "category": "材料",
+          "title": "ソフトバンクＧは後場に上げ足加速、アンソロピック効果とオープンＡＩの早期上場観測も追い風",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612160675"
+        },
+        {
+          "datetime": "2026-12-15T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1レーザーテック、ヤマトモビM、楽天銀行など",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612150134"
+        },
+        {
+          "datetime": "2026-12-14T15:51:22+09:00",
+          "category": "材料",
+          "title": "本日の注目個別銘柄：エターナルG、ACCESS、シルバーライフなど",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612140852"
+        },
+        {
+          "datetime": "2026-12-14T14:14:09+09:00",
+          "category": "材料",
+          "title": "ソフトバンクＧ---大幅反発、オープンAIの来年上半期IPO計画報道など材料視",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612140688"
+        },
+        {
+          "datetime": "2026-12-11T17:39:00+09:00",
+          "category": "市況",
+          "title": "来週の株式相場に向けて＝ＡＩ株不安が再燃、米オラクルやマイクロン決算など注目",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612111199"
+        },
+        {
+          "datetime": "2026-12-11T09:30:00+09:00",
+          "category": "材料",
+          "title": "ソフトバンクＧなどＡＩ・半導体株が大幅安、データセンター建設への警戒感高まる",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612110407"
+        },
+        {
+          "datetime": "2026-12-11T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1大村紙業、インフォメティス、ANYCOLORなど",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612110161"
+        },
+        {
+          "datetime": "2026-12-10T12:31:00+09:00",
+          "category": "材料",
+          "title": "アドテストが下げ転換、ネオクラウドの投資計画巡る懸念再燃しＡＩ・半導体関連に売り圧力",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612100614"
+        },
+        {
+          "datetime": "2026-12-08T17:30:00+09:00",
+          "category": "市況",
+          "title": "明日の株式相場に向けて＝エッジ・セキュリティーの伏流「バーコード関連」",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612081111"
+        },
+        {
+          "datetime": "2026-12-08T13:35:00+09:00",
+          "category": "材料",
+          "title": "＜みんかぶ・個人投資家の予想から＞＝「買い予想数上昇」２位にソフトバンクＧ",
+          "url": "https://kabutan.jp/stock/news?code=9984&b=n202612080710"
+        }
+      ]
+    },
+    {
+      "code": "3697",
+      "name": "ＳＨＩＦＴ",
+      "market": "プライム",
+      "mcap_oku": 2862,
+      "mcap_source": "jquants",
+      "pct": 3.01,
+      "pts": 1153.2,
+      "close": 1119.5,
+      "volume": 11500,
+      "turnover_yen": 13261800,
+      "turnover_m": 13.3,
+      "disclosures": [],
+      "factor": "みずほ証券が16日付で投資判断を「中立」から「買い」に引き上げ、目標株価を1,600円としたことが、17時配信の[株探](https://kabutan.jp/news/marketnews/?b=n202612161074)のレーティング日報で伝わり、材料視した買いが入ったとみられる。16日は2.7%安の1,119.5円で引けたが、PTSでは前日終値（1,151円）の水準まで戻した。",
+      "factor_kind": "報道",
+      "rank": 5,
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-16T17:00:04+09:00",
+          "category": "特集",
+          "title": "レーティング日報【格上げ↑】　(12月16日)",
+          "url": "https://kabutan.jp/stock/news?code=3697&b=n202612161074"
+        },
+        {
+          "datetime": "2026-12-14T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1ベステラ、INTLOOP、リクルートHDなど",
+          "url": "https://kabutan.jp/stock/news?code=3697&b=n202612140014"
+        },
+        {
+          "datetime": "2026-12-12T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1 ベステラ、INTLOOP、リクルートHDなど",
+          "url": "https://kabutan.jp/stock/news?code=3697&b=n202612120088"
+        },
+        {
+          "datetime": "2026-12-09T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2アスタリスク、ファンディーノ、ユビキタスAIなど",
+          "url": "https://kabutan.jp/stock/news?code=3697&b=n202612090122"
+        },
+        {
+          "datetime": "2026-12-07T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1富士通、GMOグローバルサイン・ホールディングス、大塚商会など",
+          "url": "https://kabutan.jp/stock/news?code=3697&b=n202612070014"
+        },
+        {
+          "datetime": "2026-12-05T08:50:00+09:00",
+          "category": "注目",
+          "title": "今週の【話題株ダイジェスト】 ユビＡＩ、児玉化、Ｈｍｃｏｍｍ (11月30日～12月4日)",
+          "url": "https://kabutan.jp/stock/news?code=3697&b=n202612050144"
+        },
+        {
+          "datetime": "2026-12-05T07:15:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part1富士通、GMOグローバルサイン・ホールディングス、大塚商会など",
+          "url": "https://kabutan.jp/stock/news?code=3697&b=n202612050104"
+        },
+        {
+          "datetime": "2026-12-04T15:32:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・４日＞（大引け）＝ＩＤＨＤ、大戸屋ＨＤ、ＴＢＳＨＤなど",
+          "url": "https://kabutan.jp/stock/news?code=3697&b=n202612041059"
+        },
+        {
+          "datetime": "2026-12-04T11:32:00+09:00",
+          "category": "材料",
+          "title": "＜動意株・４日＞（前引け）＝サイバーキュリティー関連、ＳＨＩＦＴ、内田洋",
+          "url": "https://kabutan.jp/stock/news?code=3697&b=n202612040598"
+        },
+        {
+          "datetime": "2026-12-04T09:30:00+09:00",
+          "category": "材料",
+          "title": "ＳＨＩＦＴに買い先行、ゲーム向けＡＩテストソリューションの提供開始",
+          "url": "https://kabutan.jp/stock/news?code=3697&b=n202612040338"
+        },
+        {
+          "datetime": "2026-12-02T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2 Sansan、セイファート、エイチエムコムなど",
+          "url": "https://kabutan.jp/stock/news?code=3697&b=n202612020124"
+        },
+        {
+          "datetime": "2026-12-01T15:30:00+09:00",
+          "category": "開示",
+          "title": "法定事後開示書類（吸収合併）（DICO株式会社）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261201/140120261130589144/"
+        }
+      ]
+    }
+  ],
+  "dropped_turnover": [
+    {
+      "code": "9163",
+      "name": "ナレルグループ",
+      "pct": 20.87,
+      "turnover_m": 2.9,
+      "volume": 1000
+    },
+    {
+      "code": "184A",
+      "name": "学びエイド",
+      "pct": 20.0,
+      "turnover_m": 2.0,
+      "volume": 4100
+    },
+    {
+      "code": "1447",
+      "name": "ＳＡＡＦホールディングス",
+      "pct": 11.88,
+      "turnover_m": 0.1,
+      "volume": 200
+    },
+    {
+      "code": "6078",
+      "name": "バリューＨＲ",
+      "pct": 10.45,
+      "turnover_m": 0.3,
+      "volume": 200
+    },
+    {
+      "code": "3853",
+      "name": "アステリア",
+      "pct": 10.09,
+      "turnover_m": 3.3,
+      "volume": 3900
+    },
+    {
+      "code": "625A",
+      "name": "Ｓｋｙｆａｌｌ",
+      "pct": 10.02,
+      "turnover_m": 0.1,
+      "volume": 100
+    },
+    {
+      "code": "7603",
+      "name": "ジーイエット",
+      "pct": 10.0,
+      "turnover_m": 1.5,
+      "volume": 76700
+    },
+    {
+      "code": "9272",
+      "name": "ブティックス",
+      "pct": 9.97,
+      "turnover_m": 4.2,
+      "volume": 2600
+    },
+    {
+      "code": "2338",
+      "name": "クオンタムソリューションズ",
+      "pct": 8.7,
+      "turnover_m": 0.0,
+      "volume": 200
+    },
+    {
+      "code": "504A",
+      "name": "イノバセル",
+      "pct": 6.8,
+      "turnover_m": 0.1,
+      "volume": 200
+    },
+    {
+      "code": "3082",
+      "name": "きちりホールディングス",
+      "pct": 5.94,
+      "turnover_m": 0.4,
+      "volume": 400
+    },
+    {
+      "code": "6166",
+      "name": "中村超硬",
+      "pct": 5.91,
+      "turnover_m": 0.5,
+      "volume": 1100
+    },
+    {
+      "code": "5240",
+      "name": "ｍｏｎｏＡＩ　ｔｅｃｈｎｏｌｏｇｙ",
+      "pct": 4.58,
+      "turnover_m": 3.8,
+      "volume": 28100
+    },
+    {
+      "code": "190A",
+      "name": "Ｃｈｏｒｄｉａ　Ｔｈｅｒａｐｅｕｔｉｃｓ",
+      "pct": 4.26,
+      "turnover_m": 0.1,
+      "volume": 1200
+    },
+    {
+      "code": "4082",
+      "name": "第一稀元素化学工業",
+      "pct": 3.66,
+      "turnover_m": 0.9,
+      "volume": 600
+    },
+    {
+      "code": "6464",
+      "name": "ツバキ・ナカシマ",
+      "pct": 3.53,
+      "turnover_m": 0.1,
+      "volume": 700
+    }
+  ],
+  "dropped_mcap": [
+    {
+      "code": "4586",
+      "name": "メドレックス",
+      "pct": 41.89,
+      "turnover_m": 568.8,
+      "mcap_oku": 82
+    },
+    {
+      "code": "4576",
+      "name": "デ・ウエスタン・セラピテクス研究所",
+      "pct": 16.59,
+      "turnover_m": 100.0,
+      "mcap_oku": 28
+    },
+    {
+      "code": "3664",
+      "name": "ＷＩＺＥ",
+      "pct": 10.0,
+      "turnover_m": 26.5,
+      "mcap_oku": 17
+    },
+    {
+      "code": "7776",
+      "name": "セルシード",
+      "pct": 8.89,
+      "turnover_m": 88.7,
+      "mcap_oku": 82
+    },
+    {
+      "code": "2667",
+      "name": "イメージ　ワン",
+      "pct": 6.46,
+      "turnover_m": 10.2,
+      "mcap_oku": 16
+    }
+  ]
+}
