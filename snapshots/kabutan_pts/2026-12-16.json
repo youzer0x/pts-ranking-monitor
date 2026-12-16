@@ -1,0 +1,277 @@
+{
+ "session_date": "2026-12-16",
+ "fetched_at": "2026-12-17 06:06 JST",
+ "min_pct": 3.0,
+ "rows": [
+  {
+   "code": "4586",
+   "name": "メドレックス",
+   "badge": "東Ｓ",
+   "close_k": 111.0,
+   "pts": 157.5,
+   "pct": 41.89,
+   "volume": 3611700,
+   "turnover_yen": 568842750.0
+  },
+  {
+   "code": "9163",
+   "name": "ナレルＧ",
+   "badge": "東Ｇ",
+   "close_k": 2396.0,
+   "pts": 2896.0,
+   "pct": 20.87,
+   "volume": 1000,
+   "turnover_yen": 2896000.0
+  },
+  {
+   "code": "184A",
+   "name": "学びエイド",
+   "badge": "東Ｇ",
+   "close_k": 400.0,
+   "pts": 480.0,
+   "pct": 20.0,
+   "volume": 4100,
+   "turnover_yen": 1968000.0
+  },
+  {
+   "code": "4576",
+   "name": "ＤＷセラピ研",
+   "badge": "東Ｇ",
+   "close_k": 44.0,
+   "pts": 51.3,
+   "pct": 16.59,
+   "volume": 1949700,
+   "turnover_yen": 100019610.0
+  },
+  {
+   "code": "2160",
+   "name": "ジーエヌアイ",
+   "badge": "東Ｇ",
+   "close_k": 2824.0,
+   "pts": 3242.0,
+   "pct": 14.8,
+   "volume": 612100,
+   "turnover_yen": 1984428200.0
+  },
+  {
+   "code": "1447",
+   "name": "ＳＡＡＦＨＤ",
+   "badge": "東Ｇ",
+   "close_k": 261.0,
+   "pts": 292.0,
+   "pct": 11.88,
+   "volume": 200,
+   "turnover_yen": 58400.0
+  },
+  {
+   "code": "6078",
+   "name": "バリューＨＲ",
+   "badge": "東Ｐ",
+   "close_k": 1358.0,
+   "pts": 1499.9,
+   "pct": 10.45,
+   "volume": 200,
+   "turnover_yen": 299980.0
+  },
+  {
+   "code": "3853",
+   "name": "アステリア",
+   "badge": "東Ｐ",
+   "close_k": 763.0,
+   "pts": 840.0,
+   "pct": 10.09,
+   "volume": 3900,
+   "turnover_yen": 3276000.0
+  },
+  {
+   "code": "625A",
+   "name": "スカイフォル",
+   "badge": "東Ｇ",
+   "close_k": 898.0,
+   "pts": 988.0,
+   "pct": 10.02,
+   "volume": 100,
+   "turnover_yen": 98800.0
+  },
+  {
+   "code": "3664",
+   "name": "ＷＩＺＥ",
+   "badge": "東Ｇ",
+   "close_k": 14.0,
+   "pts": 15.4,
+   "pct": 10.0,
+   "volume": 1721400,
+   "turnover_yen": 26509560.0
+  },
+  {
+   "code": "7603",
+   "name": "ジーイエット",
+   "badge": "東Ｓ",
+   "close_k": 18.0,
+   "pts": 19.8,
+   "pct": 10.0,
+   "volume": 76700,
+   "turnover_yen": 1518660.0
+  },
+  {
+   "code": "9272",
+   "name": "ブティックス",
+   "badge": "東Ｇ",
+   "close_k": 1455.0,
+   "pts": 1600.0,
+   "pct": 9.97,
+   "volume": 2600,
+   "turnover_yen": 4160000.0
+  },
+  {
+   "code": "7776",
+   "name": "セルシード",
+   "badge": "東Ｇ",
+   "close_k": 208.0,
+   "pts": 226.5,
+   "pct": 8.89,
+   "volume": 391800,
+   "turnover_yen": 88742700.0
+  },
+  {
+   "code": "2338",
+   "name": "クオンタムＳ",
+   "badge": "東Ｓ",
+   "close_k": 115.0,
+   "pts": 125.0,
+   "pct": 8.7,
+   "volume": 200,
+   "turnover_yen": 25000.0
+  },
+  {
+   "code": "8966",
+   "name": "平和不リート",
+   "badge": "東Ｒ",
+   "close_k": 119200.0,
+   "pts": 128500.0,
+   "pct": 7.8,
+   "volume": 1,
+   "turnover_yen": 128500.0
+  },
+  {
+   "code": "504A",
+   "name": "イノバセル",
+   "badge": "東Ｇ",
+   "close_k": 412.0,
+   "pts": 440.0,
+   "pct": 6.8,
+   "volume": 200,
+   "turnover_yen": 88000.0
+  },
+  {
+   "code": "2667",
+   "name": "イメージワン",
+   "badge": "東Ｓ",
+   "close_k": 99.0,
+   "pts": 105.4,
+   "pct": 6.46,
+   "volume": 96800,
+   "turnover_yen": 10202720.0
+  },
+  {
+   "code": "3082",
+   "name": "きちりＨＤ",
+   "badge": "東Ｓ",
+   "close_k": 989.0,
+   "pts": 1047.7,
+   "pct": 5.94,
+   "volume": 400,
+   "turnover_yen": 419080.0
+  },
+  {
+   "code": "6166",
+   "name": "中村超硬",
+   "badge": "東Ｇ",
+   "close_k": 406.0,
+   "pts": 430.0,
+   "pct": 5.91,
+   "volume": 1100,
+   "turnover_yen": 473000.0
+  },
+  {
+   "code": "5240",
+   "name": "ｍｏｎｏＡＩ",
+   "badge": "東Ｇ",
+   "close_k": 131.0,
+   "pts": 137.0,
+   "pct": 4.58,
+   "volume": 28100,
+   "turnover_yen": 3849700.0
+  },
+  {
+   "code": "190A",
+   "name": "コーディア",
+   "badge": "東Ｇ",
+   "close_k": 47.0,
+   "pts": 49.0,
+   "pct": 4.26,
+   "volume": 1200,
+   "turnover_yen": 58800.0
+  },
+  {
+   "code": "4552",
+   "name": "ＪＣＲファ",
+   "badge": "東Ｐ",
+   "close_k": 544.0,
+   "pts": 566.7,
+   "pct": 4.17,
+   "volume": 30300,
+   "turnover_yen": 17171010.0
+  },
+  {
+   "code": "2930",
+   "name": "北の達人",
+   "badge": "東Ｐ",
+   "close_k": 103.0,
+   "pts": 107.0,
+   "pct": 3.88,
+   "volume": 125600,
+   "turnover_yen": 13439200.0
+  },
+  {
+   "code": "4082",
+   "name": "稀元素",
+   "badge": "東Ｐ",
+   "close_k": 1490.0,
+   "pts": 1544.5,
+   "pct": 3.66,
+   "volume": 600,
+   "turnover_yen": 926700.0
+  },
+  {
+   "code": "6464",
+   "name": "ツバキナカ",
+   "badge": "東Ｐ",
+   "close_k": 170.0,
+   "pts": 176.0,
+   "pct": 3.53,
+   "volume": 700,
+   "turnover_yen": 123200.0
+  },
+  {
+   "code": "9984",
+   "name": "ＳＢＧ",
+   "badge": "東Ｐ",
+   "close_k": 3766.0,
+   "pts": 3898.0,
+   "pct": 3.51,
+   "volume": 317300,
+   "turnover_yen": 1236835400.0
+  },
+  {
+   "code": "3697",
+   "name": "ＳＨＩＦＴ",
+   "badge": "東Ｐ",
+   "close_k": 1119.5,
+   "pts": 1153.2,
+   "pct": 3.01,
+   "volume": 11500,
+   "turnover_yen": 13261800.0
+  }
+ ]
+}
