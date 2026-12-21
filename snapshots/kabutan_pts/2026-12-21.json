@@ -1,0 +1,327 @@
+{
+ "session_date": "2026-12-21",
+ "fetched_at": "2026-12-22 06:06 JST",
+ "min_pct": 3.0,
+ "rows": [
+  {
+   "code": "3021",
+   "name": "ＰＣＮＥＴ",
+   "badge": "東Ｓ",
+   "close_k": 1166.0,
+   "pts": 1463.0,
+   "pct": 25.47,
+   "volume": 100,
+   "turnover_yen": 146300.0
+  },
+  {
+   "code": "2183",
+   "name": "リニカル",
+   "badge": "東Ｓ",
+   "close_k": 275.0,
+   "pts": 338.4,
+   "pct": 23.05,
+   "volume": 129700,
+   "turnover_yen": 43890480.0
+  },
+  {
+   "code": "3598",
+   "name": "山喜",
+   "badge": "東Ｓ",
+   "close_k": 145.0,
+   "pts": 168.4,
+   "pct": 16.14,
+   "volume": 100,
+   "turnover_yen": 16840.0
+  },
+  {
+   "code": "4892",
+   "name": "サイフューズ",
+   "badge": "東Ｇ",
+   "close_k": 523.0,
+   "pts": 588.0,
+   "pct": 12.43,
+   "volume": 96000,
+   "turnover_yen": 56448000.0
+  },
+  {
+   "code": "2565",
+   "name": "ＧＸロジ日Ｒ",
+   "badge": "東Ｅ",
+   "close_k": 849.0,
+   "pts": 941.0,
+   "pct": 10.84,
+   "volume": 10,
+   "turnover_yen": 9410.0
+  },
+  {
+   "code": "5240",
+   "name": "ｍｏｎｏＡＩ",
+   "badge": "東Ｇ",
+   "close_k": 181.0,
+   "pts": 195.0,
+   "pct": 7.73,
+   "volume": 180300,
+   "turnover_yen": 35158500.0
+  },
+  {
+   "code": "4572",
+   "name": "カルナバイオ",
+   "badge": "東Ｇ",
+   "close_k": 319.0,
+   "pts": 340.0,
+   "pct": 6.58,
+   "volume": 200,
+   "turnover_yen": 68000.0
+  },
+  {
+   "code": "3858",
+   "name": "ユビＡＩ",
+   "badge": "東Ｓ",
+   "close_k": 886.0,
+   "pts": 942.0,
+   "pct": 6.32,
+   "volume": 486900,
+   "turnover_yen": 458659800.0
+  },
+  {
+   "code": "5244",
+   "name": "ｊｉｇ．ｊｐ",
+   "badge": "東Ｇ",
+   "close_k": 166.0,
+   "pts": 175.5,
+   "pct": 5.72,
+   "volume": 10600,
+   "turnover_yen": 1860300.0
+  },
+  {
+   "code": "410A",
+   "name": "ＧＭＯコマス",
+   "badge": "東Ｇ",
+   "close_k": 1448.0,
+   "pts": 1530.0,
+   "pct": 5.66,
+   "volume": 2900,
+   "turnover_yen": 4437000.0
+  },
+  {
+   "code": "4587",
+   "name": "ペプドリ",
+   "badge": "東Ｐ",
+   "close_k": 948.0,
+   "pts": 1000.0,
+   "pct": 5.49,
+   "volume": 9000,
+   "turnover_yen": 9000000.0
+  },
+  {
+   "code": "184A",
+   "name": "学びエイド",
+   "badge": "東Ｇ",
+   "close_k": 555.0,
+   "pts": 585.0,
+   "pct": 5.41,
+   "volume": 800,
+   "turnover_yen": 468000.0
+  },
+  {
+   "code": "8966",
+   "name": "平和不リート",
+   "badge": "東Ｒ",
+   "close_k": 119600.0,
+   "pts": 126000.0,
+   "pct": 5.35,
+   "volume": 1,
+   "turnover_yen": 126000.0
+  },
+  {
+   "code": "546A",
+   "name": "ミライニＨＤ",
+   "badge": "東Ｐ",
+   "close_k": 2202.0,
+   "pts": 2305.0,
+   "pct": 4.68,
+   "volume": 100,
+   "turnover_yen": 230500.0
+  },
+  {
+   "code": "657A",
+   "name": "ＨｉＪｏＪｏ",
+   "badge": "東Ｇ",
+   "close_k": 906.0,
+   "pts": 947.0,
+   "pct": 4.53,
+   "volume": 142600,
+   "turnover_yen": 135042200.0
+  },
+  {
+   "code": "652A",
+   "name": "トグルＨＤ",
+   "badge": "東Ｇ",
+   "close_k": 3905.0,
+   "pts": 4080.0,
+   "pct": 4.48,
+   "volume": 300,
+   "turnover_yen": 1224000.0
+  },
+  {
+   "code": "8836",
+   "name": "ＲＩＳＥ",
+   "badge": "東Ｓ",
+   "close_k": 23.0,
+   "pts": 23.9,
+   "pct": 3.91,
+   "volume": 100,
+   "turnover_yen": 2390.0
+  },
+  {
+   "code": "4498",
+   "name": "サイバトラス",
+   "badge": "東Ｇ",
+   "close_k": 2726.0,
+   "pts": 2832.1,
+   "pct": 3.89,
+   "volume": 32400,
+   "turnover_yen": 91760040.0
+  },
+  {
+   "code": "464A",
+   "name": "ＱＰＳＨＤ",
+   "badge": "東Ｇ",
+   "close_k": 1289.0,
+   "pts": 1338.0,
+   "pct": 3.8,
+   "volume": 10600,
+   "turnover_yen": 14182800.0
+  },
+  {
+   "code": "3040",
+   "name": "ソリトン",
+   "badge": "東Ｐ",
+   "close_k": 3710.0,
+   "pts": 3850.0,
+   "pct": 3.77,
+   "volume": 2000,
+   "turnover_yen": 7700000.0
+  },
+  {
+   "code": "7774",
+   "name": "Ｊティッシュ",
+   "badge": "東Ｇ",
+   "close_k": 771.0,
+   "pts": 800.0,
+   "pct": 3.76,
+   "volume": 2000,
+   "turnover_yen": 1600000.0
+  },
+  {
+   "code": "3796",
+   "name": "いい生活",
+   "badge": "東Ｓ",
+   "close_k": 275.0,
+   "pts": 285.0,
+   "pct": 3.64,
+   "volume": 400,
+   "turnover_yen": 114000.0
+  },
+  {
+   "code": "8023",
+   "name": "ＤＡＩＫＯＸ",
+   "badge": "東Ｓ",
+   "close_k": 1063.0,
+   "pts": 1101.0,
+   "pct": 3.57,
+   "volume": 600,
+   "turnover_yen": 660600.0
+  },
+  {
+   "code": "3664",
+   "name": "ＷＩＺＥ",
+   "badge": "東Ｇ",
+   "close_k": 14.0,
+   "pts": 14.5,
+   "pct": 3.57,
+   "volume": 70500,
+   "turnover_yen": 1022250.0
+  },
+  {
+   "code": "6946",
+   "name": "日本アビオ",
+   "badge": "東Ｓ",
+   "close_k": 4935.0,
+   "pts": 5100.0,
+   "pct": 3.34,
+   "volume": 300,
+   "turnover_yen": 1530000.0
+  },
+  {
+   "code": "3923",
+   "name": "ラクス",
+   "badge": "東Ｐ",
+   "close_k": 930.1,
+   "pts": 960.0,
+   "pct": 3.21,
+   "volume": 200,
+   "turnover_yen": 192000.0
+  },
+  {
+   "code": "3694",
+   "name": "オプティム",
+   "badge": "東Ｐ",
+   "close_k": 412.0,
+   "pts": 425.0,
+   "pct": 3.16,
+   "volume": 100,
+   "turnover_yen": 42500.0
+  },
+  {
+   "code": "7965",
+   "name": "象印",
+   "badge": "東Ｐ",
+   "close_k": 1402.0,
+   "pts": 1446.0,
+   "pct": 3.14,
+   "volume": 15300,
+   "turnover_yen": 22123800.0
+  },
+  {
+   "code": "4586",
+   "name": "メドレックス",
+   "badge": "東Ｓ",
+   "close_k": 160.0,
+   "pts": 165.0,
+   "pct": 3.13,
+   "volume": 282300,
+   "turnover_yen": 46579500.0
+  },
+  {
+   "code": "4395",
+   "name": "アクリート",
+   "badge": "東Ｇ",
+   "close_k": 999.0,
+   "pts": 1030.1,
+   "pct": 3.11,
+   "volume": 23100,
+   "turnover_yen": 23795309.999999996
+  },
+  {
+   "code": "6533",
+   "name": "オーケストラ",
+   "badge": "東Ｐ",
+   "close_k": 2086.0,
+   "pts": 2150.0,
+   "pct": 3.07,
+   "volume": 300,
+   "turnover_yen": 645000.0
+  },
+  {
+   "code": "1783",
+   "name": "ファンタジス",
+   "badge": "東Ｓ",
+   "close_k": 60.0,
+   "pts": 61.8,
+   "pct": 3.0,
+   "volume": 216400,
+   "turnover_yen": 13373520.0
+  }
+ ]
+}
