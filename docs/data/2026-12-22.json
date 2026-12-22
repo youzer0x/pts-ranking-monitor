@@ -1,0 +1,371 @@
+{
+  "session_date": "2026-12-22",
+  "next_date": "2026-12-23",
+  "session_window": "2026-12-22 17:00 → 2026-12-23 06:00 JST",
+  "generated_at": "2026-12-23 06:06 JST",
+  "criteria": {
+    "min_pct": 3.0,
+    "min_turnover_yen": 10000000,
+    "min_mcap_oku": 100,
+    "max_rows": 20,
+    "mcap_method": "jquants_valuation"
+  },
+  "counts": {
+    "qualifying": 3,
+    "published": 3,
+    "capped": 0,
+    "dropped_turnover": 15,
+    "dropped_mcap": 3
+  },
+  "rows": [
+    {
+      "code": "657A",
+      "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎｅｒｓ",
+      "market": "グロース",
+      "mcap_oku": 551,
+      "mcap_source": "jquants",
+      "pct": 7.01,
+      "pts": 1130.0,
+      "close": 1056.0,
+      "volume": 216700,
+      "turnover_yen": 244871000,
+      "turnover_m": 244.9,
+      "disclosures": [],
+      "factor": "当日固有の材料は確認できず。12月10日公表の27年10月期予想は営業益78億3800万円（前期比4.4倍）で、運用ファンドが持つ米スペースX株の売却（11月末で対象の約76%が完了）に伴う成功報酬が柱である（[決算短信](https://tdnet-pdf.kabutan.jp/20261210/140120261207592857.pdf)）。同予想を起点とする物色が続き、22日の東証で2日連続のストップ高となった流れがPTSにも及んだとみられる（[株探](https://kabutan.jp/stock/news?code=657A&b=n202612221015)）。",
+      "factor_kind": "テーマ",
+      "rank": 1,
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-22T15:40:04+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 8 銘柄　　S安＝ 0 銘柄　(12月22日)",
+          "url": "https://kabutan.jp/stock/news?code=657A&b=n202612221015"
+        },
+        {
+          "datetime": "2026-12-22T11:51:02+09:00",
+          "category": "５％",
+          "title": "ＨｉＪｏＪｏについて、みずほ証券は保有割合が5％未満に減少したと報告 [変更報告書No.1]",
+          "url": "https://kabutan.jp/stock/news?code=657A&b=n202612220558"
+        },
+        {
+          "datetime": "2026-12-21T15:40:03+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 18 銘柄　　S安＝ 0 銘柄　(12月21日)",
+          "url": "https://kabutan.jp/stock/news?code=657A&b=n202612210900"
+        },
+        {
+          "datetime": "2026-12-14T17:30:00+09:00",
+          "category": "市況",
+          "title": "明日の株式相場に向けて＝バイオ株から直近ＩＰＯ銘柄に向かう循環物色の波状攻撃",
+          "url": "https://kabutan.jp/stock/news?code=657A&b=n202612141024"
+        },
+        {
+          "datetime": "2026-12-14T15:40:04+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 6 銘柄　　S安＝ 1 銘柄　(12月14日)",
+          "url": "https://kabutan.jp/stock/news?code=657A&b=n202612140805"
+        },
+        {
+          "datetime": "2026-12-14T10:23:00+09:00",
+          "category": "材料",
+          "title": "＜みんかぶ・個人投資家の予想から＞＝「買い予想数上昇」２位にＨｉＪｏＪｏ",
+          "url": "https://kabutan.jp/stock/news?code=657A&b=n202612140302"
+        },
+        {
+          "datetime": "2026-12-12T08:50:00+09:00",
+          "category": "注目",
+          "title": "今週の【話題株ダイジェスト】 モンラボ、ＨｉＪｏＪｏ、シンバイオ (12月7日～11日)",
+          "url": "https://kabutan.jp/stock/news?code=657A&b=n202612120129"
+        },
+        {
+          "datetime": "2026-12-12T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2スバル興業、カンロ、タイミーなど",
+          "url": "https://kabutan.jp/stock/news?code=657A&b=n202612120092"
+        },
+        {
+          "datetime": "2026-12-12T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2スバル興業、カンロ、タイミーなど",
+          "url": "https://kabutan.jp/stock/news?code=657A&b=n202612120091"
+        },
+        {
+          "datetime": "2026-12-11T15:46:30+09:00",
+          "category": "材料",
+          "title": "新興市場銘柄ダイジェスト:DELTA－Pが急騰、HiJoJoがストップ高",
+          "url": "https://kabutan.jp/stock/news?code=657A&b=n202612111004"
+        },
+        {
+          "datetime": "2026-12-11T15:40:06+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 5 銘柄　　S安＝ 4 銘柄　(12月11日)",
+          "url": "https://kabutan.jp/stock/news?code=657A&b=n202612110980"
+        },
+        {
+          "datetime": "2026-12-11T13:06:26+09:00",
+          "category": "材料",
+          "title": "HiJoJo---ストップ高買い気配、27年10月期営業利益4.4倍予想、SpaceX株売却進展",
+          "url": "https://kabutan.jp/stock/news?code=657A&b=n202612110728"
+        }
+      ]
+    },
+    {
+      "code": "8918",
+      "name": "ランド",
+      "market": "スタンダード",
+      "mcap_oku": 123,
+      "mcap_source": "jquants",
+      "pct": 6.25,
+      "pts": 8.5,
+      "close": 8.0,
+      "volume": 1761700,
+      "turnover_yen": 14974450,
+      "turnover_m": 15.0,
+      "disclosures": [],
+      "factor": "当日固有の材料は確認できず。終値8円の超低位株のため、PTSの8.5円（0.5円高）という小さな値差でも上昇率が+6.25%に達した。",
+      "factor_kind": "テーマ",
+      "rank": 2,
+      "kabutan_news": [
+        {
+          "datetime": "2026-11-06T15:40:03+09:00",
+          "category": "５％",
+          "title": "ランドについて、Long Corridor Asset Management Limitedは保有割合が5％未満に減少したと報告 [変更報告書No.9]",
+          "url": "https://kabutan.jp/stock/news?code=8918&b=n202611061478"
+        },
+        {
+          "datetime": "2026-10-08T16:00:00+09:00",
+          "category": "決算",
+          "title": "ランド、上期経常が黒字浮上で着地・6-8月期は147倍増益",
+          "url": "https://kabutan.jp/stock/news?code=8918&b=k202610080041"
+        },
+        {
+          "datetime": "2026-10-08T16:00:00+09:00",
+          "category": "開示",
+          "title": "2027年２月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
+          "url": "https://kabutan.jp/disclosures/pdf/20261008/140120261008547947/"
+        }
+      ]
+    },
+    {
+      "code": "4582",
+      "name": "シンバイオ製薬",
+      "market": "グロース",
+      "mcap_oku": 116,
+      "mcap_source": "jquants",
+      "pct": 5.58,
+      "pts": 109.8,
+      "close": 104.0,
+      "volume": 422100,
+      "turnover_yen": 46346580,
+      "turnover_m": 46.3,
+      "disclosures": [],
+      "factor": "当日固有の材料は確認できず。12月22日の通常取引で104円（前日比+19.54%、[財経新聞](https://zaikei.co.jp/article/20261222/883758.html)）へ急伸した流れが夜間も続いた可能性がある。12月21日には、移植後アデノウイルス感染症向け注射剤ブリンシドホビルの国際第3相試験で、登録が目標180例の3分の1の60例を突破したと公表（[会社発表](https://www.symbiopharma.com/news/pdf/20261221.pdf)）。17日には通期予想を下方修正していた（[業績修正開示](https://www.symbiopharma.com/news/pdf/20261217.pdf)）。",
+      "factor_kind": "テーマ",
+      "rank": 3,
+      "kabutan_news": [
+        {
+          "datetime": "2026-12-22T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2長栄、田中精密、日本アビオニクスなど",
+          "url": "https://kabutan.jp/stock/news?code=4582&b=n202612220105"
+        },
+        {
+          "datetime": "2026-12-21T11:00:03+09:00",
+          "category": "５％",
+          "title": "シンバイオについて、野村証は保有割合が5％を超えたと報告 [大量保有報告書]",
+          "url": "https://kabutan.jp/stock/news?code=4582&b=n202612210354"
+        },
+        {
+          "datetime": "2026-12-21T09:30:00+09:00",
+          "category": "開示",
+          "title": "シンバイオ製薬、IV BCVグローバル第3相臨床試験において重要マイルストーン「目標症例の3分の1」の60症例を突破",
+          "url": "https://kabutan.jp/disclosures/pdf/20261221/140120261220599717/"
+        },
+        {
+          "datetime": "2026-12-21T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2ナレルグループ、GNI、ルネサスエレクトロニクスなど",
+          "url": "https://kabutan.jp/stock/news?code=4582&b=n202612210019"
+        },
+        {
+          "datetime": "2026-12-19T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2 ナレルグループ、GNI、ルネサスエレクトロニクスなど",
+          "url": "https://kabutan.jp/stock/news?code=4582&b=n202612190126"
+        },
+        {
+          "datetime": "2026-12-18T15:40:03+09:00",
+          "category": "材料",
+          "title": "本日の【ストップ高／ストップ安】 引け　　S高＝ 6 銘柄　　S安＝ 2 銘柄　(12月18日)",
+          "url": "https://kabutan.jp/stock/news?code=4582&b=n202612180975"
+        },
+        {
+          "datetime": "2026-12-18T11:34:46+09:00",
+          "category": "材料",
+          "title": "シンバイオ製薬---パートナリング収入の計上を来期以降に見込み、通期業績予想を修正",
+          "url": "https://kabutan.jp/stock/news?code=4582&b=n202612180579"
+        },
+        {
+          "datetime": "2026-12-18T10:37:00+09:00",
+          "category": "材料",
+          "title": "シンバイオ急落、今期下方修正を嫌気",
+          "url": "https://kabutan.jp/stock/news?code=4582&b=n202612180484"
+        },
+        {
+          "datetime": "2026-12-17T16:40:00+09:00",
+          "category": "修正",
+          "title": "シンバイオ、今期最終を赤字拡大に下方修正",
+          "url": "https://kabutan.jp/stock/news?code=4582&b=k202612170012"
+        },
+        {
+          "datetime": "2026-12-17T16:40:00+09:00",
+          "category": "開示",
+          "title": "通期連結業績予想の修正に関するお知らせ",
+          "url": "https://kabutan.jp/disclosures/pdf/20261217/140120261209593542/"
+        },
+        {
+          "datetime": "2026-12-16T07:32:00+09:00",
+          "category": "材料",
+          "title": "前日に動いた銘柄 part2 楽待、NITTOKU、レセプショニストなど",
+          "url": "https://kabutan.jp/stock/news?code=4582&b=n202612160135"
+        },
+        {
+          "datetime": "2026-12-12T08:50:00+09:00",
+          "category": "注目",
+          "title": "今週の【話題株ダイジェスト】 モンラボ、ＨｉＪｏＪｏ、シンバイオ (12月7日～11日)",
+          "url": "https://kabutan.jp/stock/news?code=4582&b=n202612120129"
+        }
+      ]
+    }
+  ],
+  "dropped_turnover": [
+    {
+      "code": "2978",
+      "name": "ツクルバ",
+      "pct": 30.82,
+      "turnover_m": 0.1,
+      "volume": 700
+    },
+    {
+      "code": "291A",
+      "name": "リスキル",
+      "pct": 20.15,
+      "turnover_m": 0.5,
+      "volume": 200
+    },
+    {
+      "code": "4293",
+      "name": "セプテーニ・ホールディングス",
+      "pct": 9.77,
+      "turnover_m": 0.7,
+      "volume": 1200
+    },
+    {
+      "code": "6159",
+      "name": "ミクロン精密",
+      "pct": 7.78,
+      "turnover_m": 8.2,
+      "volume": 1700
+    },
+    {
+      "code": "7776",
+      "name": "セルシード",
+      "pct": 6.11,
+      "turnover_m": 9.3,
+      "volume": 47500
+    },
+    {
+      "code": "9253",
+      "name": "スローガン",
+      "pct": 6.1,
+      "turnover_m": 5.5,
+      "volume": 6300
+    },
+    {
+      "code": "2673",
+      "name": "夢みつけ隊",
+      "pct": 5.88,
+      "turnover_m": 0.0,
+      "volume": 500
+    },
+    {
+      "code": "1518",
+      "name": "三井松島ホールディングス",
+      "pct": 5.82,
+      "turnover_m": 9.5,
+      "volume": 3800
+    },
+    {
+      "code": "8894",
+      "name": "ＲＥＶＯＬＵＴＩＯＮ",
+      "pct": 5.0,
+      "turnover_m": 0.4,
+      "volume": 27500
+    },
+    {
+      "code": "3823",
+      "name": "ＴＨＥ　ＷＨＹ　ＨＯＷ　ＤＯ　ＣＯＭＰＡＮＹ",
+      "pct": 3.75,
+      "turnover_m": 1.4,
+      "volume": 33300
+    },
+    {
+      "code": "2459",
+      "name": "アウンコンサルティング",
+      "pct": 3.74,
+      "turnover_m": 0.3,
+      "volume": 3000
+    },
+    {
+      "code": "6742",
+      "name": "京三製作所",
+      "pct": 3.67,
+      "turnover_m": 1.1,
+      "volume": 1100
+    },
+    {
+      "code": "3664",
+      "name": "ＷＩＺＥ",
+      "pct": 3.57,
+      "turnover_m": 1.5,
+      "volume": 103700
+    },
+    {
+      "code": "664A",
+      "name": "ＴＯＫＩＵＭ",
+      "pct": 3.38,
+      "turnover_m": 0.4,
+      "volume": 400
+    },
+    {
+      "code": "3976",
+      "name": "シャノン",
+      "pct": 3.3,
+      "turnover_m": 0.2,
+      "volume": 300
+    }
+  ],
+  "dropped_mcap": [
+    {
+      "code": "3133",
+      "name": "海帆",
+      "pct": 18.21,
+      "turnover_m": 46.1,
+      "mcap_oku": 38
+    },
+    {
+      "code": "5597",
+      "name": "ブルーイノベーション",
+      "pct": 14.39,
+      "turnover_m": 50.1,
+      "mcap_oku": 43
+    },
+    {
+      "code": "2586",
+      "name": "フルッタフルッタ",
+      "pct": 10.53,
+      "turnover_m": 10.9,
+      "mcap_oku": 44
+    }
+  ]
+}
