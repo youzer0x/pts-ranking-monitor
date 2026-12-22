@@ -1,0 +1,247 @@
+{
+ "session_date": "2026-12-22",
+ "fetched_at": "2026-12-23 06:06 JST",
+ "min_pct": 3.0,
+ "rows": [
+  {
+   "code": "2978",
+   "name": "ツクルバ",
+   "badge": "東Ｇ",
+   "close_k": 159.0,
+   "pts": 208.0,
+   "pct": 30.82,
+   "volume": 700,
+   "turnover_yen": 145600.0
+  },
+  {
+   "code": "291A",
+   "name": "リスキル",
+   "badge": "東Ｇ",
+   "close_k": 1985.0,
+   "pts": 2385.0,
+   "pct": 20.15,
+   "volume": 200,
+   "turnover_yen": 477000.0
+  },
+  {
+   "code": "3133",
+   "name": "海帆",
+   "badge": "東Ｇ",
+   "close_k": 28.0,
+   "pts": 33.1,
+   "pct": 18.21,
+   "volume": 1393000,
+   "turnover_yen": 46108300.0
+  },
+  {
+   "code": "5597",
+   "name": "ブルーイノベ",
+   "badge": "東Ｇ",
+   "close_k": 1056.0,
+   "pts": 1208.0,
+   "pct": 14.39,
+   "volume": 41500,
+   "turnover_yen": 50132000.0
+  },
+  {
+   "code": "2586",
+   "name": "フルッタ",
+   "badge": "東Ｇ",
+   "close_k": 38.0,
+   "pts": 42.0,
+   "pct": 10.53,
+   "volume": 260400,
+   "turnover_yen": 10936800.0
+  },
+  {
+   "code": "4293",
+   "name": "セプテニＨＤ",
+   "badge": "東Ｓ",
+   "close_k": 522.0,
+   "pts": 573.0,
+   "pct": 9.77,
+   "volume": 1200,
+   "turnover_yen": 687600.0
+  },
+  {
+   "code": "6159",
+   "name": "ミクロン",
+   "badge": "東Ｓ",
+   "close_k": 4500.0,
+   "pts": 4850.0,
+   "pct": 7.78,
+   "volume": 1700,
+   "turnover_yen": 8245000.0
+  },
+  {
+   "code": "657A",
+   "name": "ＨｉＪｏＪｏ",
+   "badge": "東Ｇ",
+   "close_k": 1056.0,
+   "pts": 1130.0,
+   "pct": 7.01,
+   "volume": 216700,
+   "turnover_yen": 244871000.0
+  },
+  {
+   "code": "8918",
+   "name": "ランド",
+   "badge": "東Ｓ",
+   "close_k": 8.0,
+   "pts": 8.5,
+   "pct": 6.25,
+   "volume": 1761700,
+   "turnover_yen": 14974450.0
+  },
+  {
+   "code": "7776",
+   "name": "セルシード",
+   "badge": "東Ｇ",
+   "close_k": 185.0,
+   "pts": 196.3,
+   "pct": 6.11,
+   "volume": 47500,
+   "turnover_yen": 9324250.0
+  },
+  {
+   "code": "9253",
+   "name": "スローガン",
+   "badge": "東Ｇ",
+   "close_k": 820.0,
+   "pts": 870.0,
+   "pct": 6.1,
+   "volume": 6300,
+   "turnover_yen": 5481000.0
+  },
+  {
+   "code": "2673",
+   "name": "夢みつけ隊",
+   "badge": "東Ｓ",
+   "close_k": 85.0,
+   "pts": 90.0,
+   "pct": 5.88,
+   "volume": 500,
+   "turnover_yen": 45000.0
+  },
+  {
+   "code": "1518",
+   "name": "三井松島ＨＤ",
+   "badge": "東Ｐ",
+   "close_k": 2353.0,
+   "pts": 2490.0,
+   "pct": 5.82,
+   "volume": 3800,
+   "turnover_yen": 9462000.0
+  },
+  {
+   "code": "4582",
+   "name": "シンバイオ",
+   "badge": "東Ｇ",
+   "close_k": 104.0,
+   "pts": 109.8,
+   "pct": 5.58,
+   "volume": 422100,
+   "turnover_yen": 46346580.0
+  },
+  {
+   "code": "3281",
+   "name": "ＧＬＰ",
+   "badge": "東Ｒ",
+   "close_k": 140900.0,
+   "pts": 148500.0,
+   "pct": 5.39,
+   "volume": 2,
+   "turnover_yen": 297000.0
+  },
+  {
+   "code": "8894",
+   "name": "レボリュー",
+   "badge": "東Ｓ",
+   "close_k": 14.0,
+   "pts": 14.7,
+   "pct": 5.0,
+   "volume": 27500,
+   "turnover_yen": 404250.0
+  },
+  {
+   "code": "3823",
+   "name": "ＷＨＤＣ",
+   "badge": "東Ｓ",
+   "close_k": 40.0,
+   "pts": 41.5,
+   "pct": 3.75,
+   "volume": 33300,
+   "turnover_yen": 1381950.0
+  },
+  {
+   "code": "2459",
+   "name": "アウン",
+   "badge": "東Ｓ",
+   "close_k": 107.0,
+   "pts": 111.0,
+   "pct": 3.74,
+   "volume": 3000,
+   "turnover_yen": 333000.0
+  },
+  {
+   "code": "1699",
+   "name": "野村原油",
+   "badge": "東Ｅ",
+   "close_k": 703.8,
+   "pts": 730.0,
+   "pct": 3.72,
+   "volume": 990,
+   "turnover_yen": 722700.0
+  },
+  {
+   "code": "6742",
+   "name": "京三",
+   "badge": "東Ｐ",
+   "close_k": 926.0,
+   "pts": 960.0,
+   "pct": 3.67,
+   "volume": 1100,
+   "turnover_yen": 1056000.0
+  },
+  {
+   "code": "3664",
+   "name": "ＷＩＺＥ",
+   "badge": "東Ｇ",
+   "close_k": 14.0,
+   "pts": 14.5,
+   "pct": 3.57,
+   "volume": 103700,
+   "turnover_yen": 1503650.0
+  },
+  {
+   "code": "664A",
+   "name": "トキウム",
+   "badge": "東Ｇ",
+   "close_k": 948.0,
+   "pts": 980.0,
+   "pct": 3.38,
+   "volume": 400,
+   "turnover_yen": 392000.0
+  },
+  {
+   "code": "3976",
+   "name": "シャノン",
+   "badge": "東Ｇ",
+   "close_k": 578.0,
+   "pts": 597.1,
+   "pct": 3.3,
+   "volume": 300,
+   "turnover_yen": 179130.0
+  },
+  {
+   "code": "318A",
+   "name": "ＶＩＸＥＴＦ",
+   "badge": "東Ｅ",
+   "close_k": 386.2,
+   "pts": 398.8,
+   "pct": 3.26,
+   "volume": 27150,
+   "turnover_yen": 10827420.0
+  }
+ ]
+}
