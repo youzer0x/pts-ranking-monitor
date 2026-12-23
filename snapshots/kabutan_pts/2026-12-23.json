@@ -1,0 +1,417 @@
+{
+ "session_date": "2026-12-23",
+ "fetched_at": "2026-12-24 06:06 JST",
+ "min_pct": 3.0,
+ "rows": [
+  {
+   "code": "9366",
+   "name": "サンリツ",
+   "badge": "東Ｓ",
+   "close_k": 1545.0,
+   "pts": 1945.0,
+   "pct": 25.89,
+   "volume": 800,
+   "turnover_yen": 1556000.0
+  },
+  {
+   "code": "711A",
+   "name": "ユニテックＦ",
+   "badge": "東Ｓ",
+   "close_k": 1560.0,
+   "pts": 1960.0,
+   "pct": 25.64,
+   "volume": 206900,
+   "turnover_yen": 405524000.0
+  },
+  {
+   "code": "291A",
+   "name": "リスキル",
+   "badge": "東Ｇ",
+   "close_k": 1989.0,
+   "pts": 2389.0,
+   "pct": 20.11,
+   "volume": 100,
+   "turnover_yen": 238900.0
+  },
+  {
+   "code": "6150",
+   "name": "タケダ機械",
+   "badge": "東Ｓ",
+   "close_k": 2979.0,
+   "pts": 3475.0,
+   "pct": 16.65,
+   "volume": 800,
+   "turnover_yen": 2780000.0
+  },
+  {
+   "code": "8951",
+   "name": "ビルファンド",
+   "badge": "東Ｒ",
+   "close_k": 127500.0,
+   "pts": 145000.0,
+   "pct": 13.73,
+   "volume": 1,
+   "turnover_yen": 145000.0
+  },
+  {
+   "code": "4387",
+   "name": "ＺＵＵ",
+   "badge": "東Ｇ",
+   "close_k": 604.0,
+   "pts": 678.0,
+   "pct": 12.25,
+   "volume": 130400,
+   "turnover_yen": 88411200.0
+  },
+  {
+   "code": "9466",
+   "name": "アイドマＭＣ",
+   "badge": "東Ｓ",
+   "close_k": 216.0,
+   "pts": 238.9,
+   "pct": 10.6,
+   "volume": 200,
+   "turnover_yen": 47780.0
+  },
+  {
+   "code": "3281",
+   "name": "ＧＬＰ",
+   "badge": "東Ｒ",
+   "close_k": 140800.0,
+   "pts": 155000.0,
+   "pct": 10.09,
+   "volume": 2,
+   "turnover_yen": 310000.0
+  },
+  {
+   "code": "4552",
+   "name": "ＪＣＲファ",
+   "badge": "東Ｐ",
+   "close_k": 566.0,
+   "pts": 622.0,
+   "pct": 9.89,
+   "volume": 258100,
+   "turnover_yen": 160538200.0
+  },
+  {
+   "code": "4880",
+   "name": "セルソース",
+   "badge": "東Ｓ",
+   "close_k": 229.0,
+   "pts": 251.0,
+   "pct": 9.61,
+   "volume": 2800,
+   "turnover_yen": 702800.0
+  },
+  {
+   "code": "7201",
+   "name": "日産自",
+   "badge": "東Ｐ",
+   "close_k": 255.6,
+   "pts": 280.0,
+   "pct": 9.55,
+   "volume": 3885900,
+   "turnover_yen": 1088052000.0
+  },
+  {
+   "code": "2342",
+   "name": "トランスＧＧ",
+   "badge": "東Ｓ",
+   "close_k": 182.0,
+   "pts": 199.1,
+   "pct": 9.4,
+   "volume": 80300,
+   "turnover_yen": 15987730.0
+  },
+  {
+   "code": "8892",
+   "name": "エスコン",
+   "badge": "東Ｐ",
+   "close_k": 1069.0,
+   "pts": 1167.0,
+   "pct": 9.17,
+   "volume": 10200,
+   "turnover_yen": 11903400.0
+  },
+  {
+   "code": "6193",
+   "name": "バーチャレク",
+   "badge": "東Ｇ",
+   "close_k": 992.0,
+   "pts": 1080.0,
+   "pct": 8.87,
+   "volume": 1000,
+   "turnover_yen": 1080000.0
+  },
+  {
+   "code": "5721",
+   "name": "Ｓクリプトエ",
+   "badge": "東Ｓ",
+   "close_k": 32.0,
+   "pts": 34.5,
+   "pct": 7.81,
+   "volume": 711800,
+   "turnover_yen": 24557100.0
+  },
+  {
+   "code": "8966",
+   "name": "平和不リート",
+   "badge": "東Ｒ",
+   "close_k": 122100.0,
+   "pts": 131000.0,
+   "pct": 7.29,
+   "volume": 1,
+   "turnover_yen": 131000.0
+  },
+  {
+   "code": "7222",
+   "name": "日産車体",
+   "badge": "東Ｓ",
+   "close_k": 838.0,
+   "pts": 899.0,
+   "pct": 7.28,
+   "volume": 3000,
+   "turnover_yen": 2697000.0
+  },
+  {
+   "code": "7256",
+   "name": "河西工",
+   "badge": "東Ｓ",
+   "close_k": 359.0,
+   "pts": 385.0,
+   "pct": 7.24,
+   "volume": 16400,
+   "turnover_yen": 6314000.0
+  },
+  {
+   "code": "658A",
+   "name": "ｅｓｔｉｅ",
+   "badge": "東Ｇ",
+   "close_k": 619.0,
+   "pts": 661.0,
+   "pct": 6.79,
+   "volume": 59600,
+   "turnover_yen": 39395600.0
+  },
+  {
+   "code": "3900",
+   "name": "クラウドＷ",
+   "badge": "東Ｇ",
+   "close_k": 300.0,
+   "pts": 319.9,
+   "pct": 6.63,
+   "volume": 300,
+   "turnover_yen": 95970.0
+  },
+  {
+   "code": "5246",
+   "name": "エレメンツ",
+   "badge": "東Ｇ",
+   "close_k": 1048.0,
+   "pts": 1115.0,
+   "pct": 6.39,
+   "volume": 35600,
+   "turnover_yen": 39694000.0
+  },
+  {
+   "code": "682A",
+   "name": "半導体ブル",
+   "badge": "東Ｅ",
+   "close_k": 17715.0,
+   "pts": 18765.0,
+   "pct": 5.93,
+   "volume": 2,
+   "turnover_yen": 37530.0
+  },
+  {
+   "code": "5724",
+   "name": "アサカ理研",
+   "badge": "東Ｓ",
+   "close_k": 1935.0,
+   "pts": 2037.0,
+   "pct": 5.27,
+   "volume": 1700,
+   "turnover_yen": 3462900.0
+  },
+  {
+   "code": "1885",
+   "name": "東亜建",
+   "badge": "東Ｐ",
+   "close_k": 2549.0,
+   "pts": 2677.0,
+   "pct": 5.02,
+   "volume": 800,
+   "turnover_yen": 2141600.0
+  },
+  {
+   "code": "3133",
+   "name": "海帆",
+   "badge": "東Ｇ",
+   "close_k": 29.0,
+   "pts": 30.4,
+   "pct": 4.83,
+   "volume": 594100,
+   "turnover_yen": 18060640.0
+  },
+  {
+   "code": "6159",
+   "name": "ミクロン",
+   "badge": "東Ｓ",
+   "close_k": 4055.0,
+   "pts": 4250.0,
+   "pct": 4.81,
+   "volume": 100,
+   "turnover_yen": 425000.0
+  },
+  {
+   "code": "4082",
+   "name": "稀元素",
+   "badge": "東Ｐ",
+   "close_k": 1647.0,
+   "pts": 1723.0,
+   "pct": 4.61,
+   "volume": 4700,
+   "turnover_yen": 8098100.0
+  },
+  {
+   "code": "4884",
+   "name": "クリングル",
+   "badge": "東Ｇ",
+   "close_k": 660.0,
+   "pts": 689.9,
+   "pct": 4.53,
+   "volume": 900,
+   "turnover_yen": 620910.0
+  },
+  {
+   "code": "9444",
+   "name": "トーシンＨＤ",
+   "badge": "東Ｓ",
+   "close_k": 177.0,
+   "pts": 185.0,
+   "pct": 4.52,
+   "volume": 44800,
+   "turnover_yen": 8288000.0
+  },
+  {
+   "code": "2395",
+   "name": "新日本科学",
+   "badge": "東Ｐ",
+   "close_k": 1384.0,
+   "pts": 1442.0,
+   "pct": 4.19,
+   "volume": 6500,
+   "turnover_yen": 9373000.0
+  },
+  {
+   "code": "7624",
+   "name": "ＮａＩＴＯ",
+   "badge": "東Ｓ",
+   "close_k": 171.0,
+   "pts": 178.1,
+   "pct": 4.15,
+   "volume": 170900,
+   "turnover_yen": 30437290.0
+  },
+  {
+   "code": "3664",
+   "name": "ＷＩＺＥ",
+   "badge": "東Ｇ",
+   "close_k": 15.0,
+   "pts": 15.6,
+   "pct": 4.0,
+   "volume": 926600,
+   "turnover_yen": 14454960.0
+  },
+  {
+   "code": "8291",
+   "name": "日産東ＨＤ",
+   "badge": "東Ｓ",
+   "close_k": 509.0,
+   "pts": 528.0,
+   "pct": 3.73,
+   "volume": 1800,
+   "turnover_yen": 950400.0
+  },
+  {
+   "code": "253A",
+   "name": "ＥＴＳ・Ｇ",
+   "badge": "東Ｓ",
+   "close_k": 966.0,
+   "pts": 1000.0,
+   "pct": 3.52,
+   "volume": 100,
+   "turnover_yen": 100000.0
+  },
+  {
+   "code": "1783",
+   "name": "ファンタジス",
+   "badge": "東Ｓ",
+   "close_k": 60.0,
+   "pts": 62.0,
+   "pct": 3.33,
+   "volume": 8600,
+   "turnover_yen": 533200.0
+  },
+  {
+   "code": "6330",
+   "name": "東洋エンジ",
+   "badge": "東Ｐ",
+   "close_k": 2147.0,
+   "pts": 2216.5,
+   "pct": 3.24,
+   "volume": 29200,
+   "turnover_yen": 64721800.0
+  },
+  {
+   "code": "5574",
+   "name": "ＡＢＥＪＡ",
+   "badge": "東Ｇ",
+   "close_k": 1744.0,
+   "pts": 1800.0,
+   "pct": 3.21,
+   "volume": 2000,
+   "turnover_yen": 3600000.0
+  },
+  {
+   "code": "206A",
+   "name": "ＰＲＩＳＭバ",
+   "badge": "東Ｇ",
+   "close_k": 60.0,
+   "pts": 61.9,
+   "pct": 3.17,
+   "volume": 400,
+   "turnover_yen": 24760.0
+  },
+  {
+   "code": "5698",
+   "name": "エンビプロ",
+   "badge": "東Ｓ",
+   "close_k": 621.0,
+   "pts": 640.0,
+   "pct": 3.06,
+   "volume": 2100,
+   "turnover_yen": 1344000.0
+  },
+  {
+   "code": "7211",
+   "name": "三菱自",
+   "badge": "東Ｐ",
+   "close_k": 296.3,
+   "pts": 305.2,
+   "pct": 3.0,
+   "volume": 41300,
+   "turnover_yen": 12604760.0
+  },
+  {
+   "code": "6740",
+   "name": "Ｊディスプレ",
+   "badge": "東Ｐ",
+   "close_k": 30.0,
+   "pts": 30.9,
+   "pct": 3.0,
+   "volume": 354000,
+   "turnover_yen": 10938600.0
+  }
+ ]
+}
