@@ -1,0 +1,297 @@
+{
+ "session_date": "2026-12-25",
+ "fetched_at": "2026-12-26 06:06 JST",
+ "min_pct": 3.0,
+ "rows": [
+  {
+   "code": "148A",
+   "name": "ハッチワーク",
+   "badge": "東Ｇ",
+   "close_k": 1265.0,
+   "pts": 1565.0,
+   "pct": 23.72,
+   "volume": 200,
+   "turnover_yen": 313000.0
+  },
+  {
+   "code": "2871",
+   "name": "ニチレイ",
+   "badge": "東Ｐ",
+   "close_k": 2304.5,
+   "pts": 2804.5,
+   "pct": 21.7,
+   "volume": 12600,
+   "turnover_yen": 35336700.0
+  },
+  {
+   "code": "2750",
+   "name": "石光商事",
+   "badge": "東Ｓ",
+   "close_k": 1422.0,
+   "pts": 1722.0,
+   "pct": 21.1,
+   "volume": 200,
+   "turnover_yen": 344400.0
+  },
+  {
+   "code": "3917",
+   "name": "アイリッジ",
+   "badge": "東Ｇ",
+   "close_k": 395.0,
+   "pts": 475.0,
+   "pct": 20.25,
+   "volume": 13500,
+   "turnover_yen": 6412500.0
+  },
+  {
+   "code": "1384",
+   "name": "ホクリヨウ",
+   "badge": "東Ｓ",
+   "close_k": 2530.0,
+   "pts": 3030.0,
+   "pct": 19.76,
+   "volume": 100,
+   "turnover_yen": 303000.0
+  },
+  {
+   "code": "1813",
+   "name": "不動テトラ",
+   "badge": "東Ｐ",
+   "close_k": 2947.0,
+   "pts": 3447.0,
+   "pct": 16.97,
+   "volume": 200,
+   "turnover_yen": 689400.0
+  },
+  {
+   "code": "4934",
+   "name": "Ｐアンチエイ",
+   "badge": "東Ｇ",
+   "close_k": 480.0,
+   "pts": 555.0,
+   "pct": 15.63,
+   "volume": 200,
+   "turnover_yen": 111000.0
+  },
+  {
+   "code": "4288",
+   "name": "アズジェント",
+   "badge": "東Ｓ",
+   "close_k": 772.0,
+   "pts": 890.0,
+   "pct": 15.29,
+   "volume": 46400,
+   "turnover_yen": 41296000.0
+  },
+  {
+   "code": "4395",
+   "name": "アクリート",
+   "badge": "東Ｇ",
+   "close_k": 1112.0,
+   "pts": 1252.0,
+   "pct": 12.59,
+   "volume": 205300,
+   "turnover_yen": 257035600.0
+  },
+  {
+   "code": "6630",
+   "name": "ヤーマン",
+   "badge": "東Ｐ",
+   "close_k": 494.0,
+   "pts": 552.0,
+   "pct": 11.74,
+   "volume": 7800,
+   "turnover_yen": 4305600.0
+  },
+  {
+   "code": "4060",
+   "name": "ｒａｋｕｍｏ",
+   "badge": "東Ｇ",
+   "close_k": 1120.0,
+   "pts": 1225.0,
+   "pct": 9.38,
+   "volume": 4500,
+   "turnover_yen": 5512500.0
+  },
+  {
+   "code": "2351",
+   "name": "ＡＳＪ",
+   "badge": "東Ｓ",
+   "close_k": 274.0,
+   "pts": 298.0,
+   "pct": 8.76,
+   "volume": 100,
+   "turnover_yen": 29800.0
+  },
+  {
+   "code": "2868",
+   "name": "ＧＸＳカバコ",
+   "badge": "東Ｅ",
+   "close_k": 1121.0,
+   "pts": 1219.0,
+   "pct": 8.74,
+   "volume": 10,
+   "turnover_yen": 12190.0
+  },
+  {
+   "code": "5932",
+   "name": "三協立山",
+   "badge": "東Ｐ",
+   "close_k": 835.0,
+   "pts": 902.0,
+   "pct": 8.02,
+   "volume": 12300,
+   "turnover_yen": 11094600.0
+  },
+  {
+   "code": "7625",
+   "name": "Ｇダイニング",
+   "badge": "東Ｓ",
+   "close_k": 453.0,
+   "pts": 488.8,
+   "pct": 7.9,
+   "volume": 100,
+   "turnover_yen": 48880.0
+  },
+  {
+   "code": "3747",
+   "name": "インタートレ",
+   "badge": "東Ｓ",
+   "close_k": 379.0,
+   "pts": 406.5,
+   "pct": 7.26,
+   "volume": 135400,
+   "turnover_yen": 55040100.0
+  },
+  {
+   "code": "4598",
+   "name": "デルタフライ",
+   "badge": "東Ｇ",
+   "close_k": 68.0,
+   "pts": 72.0,
+   "pct": 5.88,
+   "volume": 100100,
+   "turnover_yen": 7207200.0
+  },
+  {
+   "code": "6573",
+   "name": "ＣＲＡＶＩＡ",
+   "badge": "東Ｇ",
+   "close_k": 16.0,
+   "pts": 16.9,
+   "pct": 5.63,
+   "volume": 13300,
+   "turnover_yen": 224769.99999999997
+  },
+  {
+   "code": "8918",
+   "name": "ランド",
+   "badge": "東Ｓ",
+   "close_k": 8.0,
+   "pts": 8.4,
+   "pct": 5.0,
+   "volume": 1438900,
+   "turnover_yen": 12086760.0
+  },
+  {
+   "code": "6166",
+   "name": "中村超硬",
+   "badge": "東Ｇ",
+   "close_k": 487.0,
+   "pts": 511.0,
+   "pct": 4.93,
+   "volume": 10000,
+   "turnover_yen": 5110000.0
+  },
+  {
+   "code": "7068",
+   "name": "ＦフォースＧ",
+   "badge": "東Ｇ",
+   "close_k": 575.0,
+   "pts": 600.0,
+   "pct": 4.35,
+   "volume": 147800,
+   "turnover_yen": 88680000.0
+  },
+  {
+   "code": "1878",
+   "name": "大東建",
+   "badge": "東Ｐ",
+   "close_k": 3437.0,
+   "pts": 3585.0,
+   "pct": 4.31,
+   "volume": 100,
+   "turnover_yen": 358500.0
+  },
+  {
+   "code": "8783",
+   "name": "ａｂｃ",
+   "badge": "東Ｓ",
+   "close_k": 37.0,
+   "pts": 38.5,
+   "pct": 4.05,
+   "volume": 4600,
+   "turnover_yen": 177100.0
+  },
+  {
+   "code": "288A",
+   "name": "ラクサス",
+   "badge": "東Ｇ",
+   "close_k": 72.0,
+   "pts": 74.8,
+   "pct": 3.89,
+   "volume": 100,
+   "turnover_yen": 7480.0
+  },
+  {
+   "code": "9552",
+   "name": "クオンツ総研",
+   "badge": "東Ｐ",
+   "close_k": 1088.0,
+   "pts": 1130.2,
+   "pct": 3.88,
+   "volume": 300,
+   "turnover_yen": 339060.0
+  },
+  {
+   "code": "5946",
+   "name": "長府製",
+   "badge": "東Ｐ",
+   "close_k": 2085.0,
+   "pts": 2165.0,
+   "pct": 3.84,
+   "volume": 1100,
+   "turnover_yen": 2381500.0
+  },
+  {
+   "code": "657A",
+   "name": "ＨｉＪｏＪｏ",
+   "badge": "東Ｇ",
+   "close_k": 1060.0,
+   "pts": 1100.0,
+   "pct": 3.77,
+   "volume": 49100,
+   "turnover_yen": 54010000.0
+  },
+  {
+   "code": "7239",
+   "name": "タチエス",
+   "badge": "東Ｐ",
+   "close_k": 2455.0,
+   "pts": 2531.0,
+   "pct": 3.1,
+   "volume": 700,
+   "turnover_yen": 1771700.0
+  },
+  {
+   "code": "2388",
+   "name": "ウェッジＨＤ",
+   "badge": "東Ｇ",
+   "close_k": 13.0,
+   "pts": 13.4,
+   "pct": 3.08,
+   "volume": 336500,
+   "turnover_yen": 4509100.0
+  }
+ ]
+}
